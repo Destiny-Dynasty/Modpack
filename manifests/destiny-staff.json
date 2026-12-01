@@ -1446,10 +1446,10 @@
       "sha256": "8434d0abc8826e2540c26741fea45a1ab9d48f650746de282b36850fa1d01999"
     },
     {
-      "path": "mods/iris-1.7.6+mc1.20.1 (SHADERS).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/584e6a64b7fd-iris-1.7.6%2Bmc1.20.1.SHADERS.jar",
-      "size": 2726899,
-      "sha256": "9eb15e563e0c9ae6eff15b7863f8432dd290cf9f724c7373e9b15b14aa829ed5"
+      "path": "mods/iris-1.7.2+mc1.20.1 (SHADERS).jar",
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/00155661a0b2-iris-1.7.2%2Bmc1.20.1.SHADERS.jar",
+      "size": 2701293,
+      "sha256": "00155661a0b28c92ddbbab914aa07bfb300e835aa6f60b161cacd48ff0e8172f"
     },
     {
       "path": "mods/Ixeris-4.6.10+1.20.1-fabric.jar",
