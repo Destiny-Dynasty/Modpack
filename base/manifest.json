@@ -43,18 +43,6 @@
       "sha256": "d047d7c6024ce3c82f299ab5f391ad0e3fa89c33bd3e3c2489dcd8d3d39ac159"
     },
     {
-      "path": "config/DistantHorizons.toml",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/236df6564aa1-DistantHorizons.toml",
-      "size": 34298,
-      "sha256": "150a478d9340cbca95758af5125f5bd82f6b7b26bfb701788d982c968f3997d1"
-    },
-    {
-      "path": "config/DistantHorizons.toml.before-disabled-default-20260801.bak",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/701ac2739dd7-DistantHorizons.toml.before-disabled-default-20260801.bak",
-      "size": 34298,
-      "sha256": "c687fb7d14fc20f72b3452572526750b8ddf693fd6a654a0648c185f2796d8b1"
-    },
-    {
       "path": "config/entityculling.json",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/6b8ebf3cadde-entityculling.json",
       "size": 2228,
@@ -1125,12 +1113,6 @@
       "size": 612523,
       "sha256": "7a82c1fd193da40a22f0ef71a39f81de4d4e878d6d47bbcd72e2b0e7107c2c9a",
       "modId": "destinygremio"
-    },
-    {
-      "path": "mods/DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/c4f22ae47f6d-DistantHorizons-3.3.3-1.20.1-fabric-forge.jar",
-      "size": 27700542,
-      "sha256": "a537a71171d935540b56b7598d0de2c106f6f5026336c713d89a1d9ea0ea14e3"
     },
     {
       "path": "mods/do_a_barrel_roll-fabric-3.6.1+1.20.1 (VISUAL - ELYTRAS).jar",
