@@ -853,17 +853,17 @@
       "sha256": "59663cb3d9d6dd16605ef5d18179889af730e9175871843c6b48a66168e8c11a"
     },
     {
-        "modId": "aeronautics",
-        "path": "mods/aeronautics.jar",
-        "github": {
-          "release": "latest",
-          "asset": "aeronautics-*.jar",
-          "repository": "Destiny-Dynasty/Mod-Releases",
-          "channel": "aeronautics"
-        },
-        "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-aeronautics-1.3.2%2Bfabric.1.20.1.1/aeronautics-1.3.2-fabric.1.20.1.1.jar",
-        "size": 2980566,
-        "sha256": "d977b8b19f0698fb7b7ae48b044c0144d17d011d4b967353ad89f56978e39ac7"
+      "modId": "aeronautics",
+      "path": "mods/aeronautics.jar",
+      "github": {
+        "release": "latest",
+        "asset": "aeronautics-*.jar",
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "channel": "aeronautics"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-aeronautics-1.3.2%2Bfabric.1.20.1.1/aeronautics-1.3.2-fabric.1.20.1.1.jar",
+      "size": 2980566,
+      "sha256": "d977b8b19f0698fb7b7ae48b044c0144d17d011d4b967353ad89f56978e39ac7"
     },
     {
       "path": "mods/alexsmobsfabric-1.20.1-1.5.0(MOBS).jar",
@@ -949,6 +949,19 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/8049e2ccafc8-BiomesOPlenty-fabric-1.20.1-19.0.0.96.GENERACION.DE.MUNDO.jar",
       "size": 22317968,
       "sha256": "0382a9e1334cb736c4f0d86cf0d002106d6a98453a709950ebbf0e939831ea72"
+    },
+    {
+      "path": "mods/blockui.jar",
+      "modId": "blockui",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "blockui",
+        "asset": "blockui-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-blockui-0.0.1-port/blockui-0.0.1-port.jar",
+      "size": 405530,
+      "sha256": "57f8046886c45b2a47ec0ffe2f131f6bc4ac04fc3b4ad050cb66c34d4cd9e41a"
     },
     {
       "path": "mods/cardinal-components-api-5.2.3 (LIBRERÍA).jar",
@@ -1256,6 +1269,19 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/28c06eec7f4b-do_a_barrel_roll-fabric-3.6.1%2B1.20.1.VISUAL.-.ELYTRAS.jar",
       "size": 502529,
       "sha256": "c9c337ab040331814e093392f05f93be10f0fe5846fe59649dd718e714c8e155"
+    },
+    {
+      "path": "mods/domum-ornamentum.jar",
+      "modId": "domum_ornamentum",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "domum-ornamentum",
+        "asset": "domum-ornamentum-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-domum-ornamentum-1.0.0-port/domum-ornamentum-1.0.0-port.jar",
+      "size": 924121,
+      "sha256": "2c6afd526089cc79998725af8302bd7ed54536e033c4cfc943dfc519aa4f54aa"
     },
     {
       "path": "mods/dragonlib-3.0.29+mc1.20.1-fabric.jar",
@@ -1571,6 +1597,25 @@
       "sha256": "8624e0217cb60d54b2288704894f2960e7cd30d25643ca3838c1b4edda337300"
     },
     {
+      "path": "mods/minecolonies.jar",
+      "modId": "minecolonies",
+      "requires": [
+        "blockui",
+        "domum_ornamentum",
+        "structurize",
+        "multipiston"
+      ],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "minecolonies",
+        "asset": "minecolonies-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-minecolonies-1.0.0-port/minecolonies-1.0.0-port.jar",
+      "size": 72405669,
+      "sha256": "71ed9fcf0fc1527a5d772408402613ec2f4d2ad1181fbe61403eb9e82a01127e"
+    },
+    {
       "path": "mods/modernfix-fabric-5.25.2+mc1.20.1 (OPTIMIZACION).jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/8e2730a54eae-modernfix-fabric-5.25.2%2Bmc1.20.1.OPTIMIZACION.jar",
       "size": 545175,
@@ -1599,6 +1644,24 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e6dd2a14f8a9-moreculling-1.20.1-0.24.6.jar",
       "size": 274523,
       "sha256": "6ba025225149a19ff152a83198c1c10cc321e9e8a7706f7c77f25523ece89854"
+    },
+    {
+      "path": "mods/multipiston.jar",
+      "modId": "multipiston",
+      "requires": [
+        "blockui",
+        "domum_ornamentum",
+        "structurize"
+      ],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "multipiston",
+        "asset": "multipiston-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-multipiston-0.0.1-port/multipiston-0.0.1-port.jar",
+      "size": 51287,
+      "sha256": "3ebe5d1fe24293037bfdd74a546da90dc9fbf2011f652e2715136726e716e3c1"
     },
     {
       "path": "mods/no_villager_cure_discount-1.0 (BALANCE ALDEANOS).jar",
@@ -1733,17 +1796,17 @@
       "sha256": "e205fac40f7f27abfa284b00f62d9c1cbd6da494a64cb984ebadd9d76ff5f3ee"
     },
     {
-        "modId": "sable",
-        "path": "mods/sable.jar",
-        "github": {
-          "release": "latest",
-          "asset": "sable-*.jar",
-          "repository": "Destiny-Dynasty/Mod-Releases",
-          "channel": "sable"
-        },
-        "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-sable-2.0.6%2Bfabric.1.20.1.1/sable-2.0.6-fabric.1.20.1.1.jar",
-        "size": 37789016,
-        "sha256": "bb1b92142fdf885f97e73a576b8a03b00c739ee6bdcac93df9987426f1a5a8cf"
+      "modId": "sable",
+      "path": "mods/sable.jar",
+      "github": {
+        "release": "latest",
+        "asset": "sable-*.jar",
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "channel": "sable"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-sable-2.0.6%2Bfabric.1.20.1.1/sable-2.0.6-fabric.1.20.1.1.jar",
+      "size": 37789016,
+      "sha256": "bb1b92142fdf885f97e73a576b8a03b00c739ee6bdcac93df9987426f1a5a8cf"
     },
     {
       "path": "mods/saintsdragons-0.9.88+fabric-1.20.1.jar",
@@ -1846,6 +1909,23 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7732d38399f3-Stellarity-v2-0e.VISUAL.jar",
       "size": 12562436,
       "sha256": "7cf2f221caa42e7a49754f8e788b07abeee3dac0545a30dc207c9deefe18a0a2"
+    },
+    {
+      "path": "mods/structurize.jar",
+      "modId": "structurize",
+      "requires": [
+        "blockui",
+        "domum_ornamentum"
+      ],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "structurize",
+        "asset": "structurize-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-structurize-1.0.0-port/structurize-1.0.0-port.jar",
+      "size": 997709,
+      "sha256": "951298df8a9db6ba574690ad9ad7261b0abcb6c4d56153001a9f77facbbb4b1b"
     },
     {
       "path": "mods/supplementaries-1.20-3.1.44-fabric.jar",

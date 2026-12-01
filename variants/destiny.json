@@ -83,6 +83,59 @@
         "repository": "Destiny-Dynasty/Mod-Releases",
         "channel": "aeronautics"
       }
+    },
+    {
+      "path": "mods/blockui.jar",
+      "modId": "blockui",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "blockui",
+        "asset": "blockui-*.jar"
+      }
+    },
+    {
+      "path": "mods/domum-ornamentum.jar",
+      "modId": "domum_ornamentum",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "domum-ornamentum",
+        "asset": "domum-ornamentum-*.jar"
+      }
+    },
+    {
+      "path": "mods/minecolonies.jar",
+      "modId": "minecolonies",
+      "requires": ["blockui", "domum_ornamentum", "structurize", "multipiston"],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "minecolonies",
+        "asset": "minecolonies-*.jar"
+      }
+    },
+    {
+      "path": "mods/multipiston.jar",
+      "modId": "multipiston",
+      "requires": ["blockui", "domum_ornamentum", "structurize"],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "multipiston",
+        "asset": "multipiston-*.jar"
+      }
+    },
+    {
+      "path": "mods/structurize.jar",
+      "modId": "structurize",
+      "requires": ["blockui", "domum_ornamentum"],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "structurize",
+        "asset": "structurize-*.jar"
+      }
     }
   ],
   "overrides": [
