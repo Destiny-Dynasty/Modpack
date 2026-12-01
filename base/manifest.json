@@ -1661,10 +1661,10 @@
       "sha256": "5cae656838b595e27d5133264374e5d90f5f35a39e343bfc5a76b908fec97c9f"
     },
     {
-      "path": "mods/sodium-fabric-0.5.13+mc1.20.1 (OPTIMIZACION).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9b1b94c41ba4-sodium-fabric-0.5.13%2Bmc1.20.1.OPTIMIZACION.jar",
-      "size": 971552,
-      "sha256": "688c26029ce69f0b1f7cf936866656ca6723228ac46c4aef5b5f793b1e6abd22"
+      "path": "mods/sodium-fabric-0.5.11+mc1.20.1 (OPTIMIZACION).jar",
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5413baaa260a-sodium-fabric-0.5.11%2Bmc1.20.1.OPTIMIZACION.jar",
+      "size": 968419,
+      "sha256": "5413baaa260a2eadcee4221b8e7105a8e2a9b5b2c84b73f704f2740319aab7df"
     },
     {
       "path": "mods/sophisticatedbackpacks-1.20.1-3.23.4.5.110.jar",
