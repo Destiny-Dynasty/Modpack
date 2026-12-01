@@ -63,7 +63,27 @@
     },
     "extras/destiny/mods/steam-n-rails-LICENSE.txt",
     "extras/destiny/mods/create-cobblestone-LICENSE.txt",
-    "extras/destiny/mods/THIRD_PARTY_SOURCE_NOTICES.txt"
+    "extras/destiny/mods/THIRD_PARTY_SOURCE_NOTICES.txt",
+    {
+      "modId": "sable",
+      "path": "mods/sable.jar",
+      "github": {
+        "release": "latest",
+        "asset": "sable-*.jar",
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "channel": "sable"
+      }
+    },
+    {
+      "modId": "aeronautics",
+      "path": "mods/aeronautics.jar",
+      "github": {
+        "release": "latest",
+        "asset": "aeronautics-*.jar",
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "channel": "aeronautics"
+      }
+    }
   ],
   "overrides": [
     {
