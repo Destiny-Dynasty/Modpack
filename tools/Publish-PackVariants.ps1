@@ -9,6 +9,8 @@ $prepared = [IO.Path]::GetFullPath((Resolve-Path -LiteralPath $PreparedDirectory
 $build = Get-Content -LiteralPath "$prepared/build.json" -Raw | ConvertFrom-Json
 if (@($build.variants).Count -eq 0) { throw 'Prepared output contains no variants.' }
 if ($build.repository -ne 'Destiny-Dynasty/Modpack' -or $build.tag -ne "modpack-$($build.version)") { throw 'Prepared output does not target the official modpack repository.' }
+$notesFile = if ($build.notesFile) { [string]$build.notesFile } else { $null }
+if ($notesFile -and ($notesFile -ne [IO.Path]::GetFileName($notesFile) -or -not (Test-Path -LiteralPath "$prepared/$notesFile"))) { throw 'Invalid release notes file.' }
 if ((& git -C $repo branch --show-current).Trim() -ne 'main' -or (& git -C $repo status --porcelain)) { throw 'Publish from a clean main checkout.' }
 $remote = (& git -C $repo remote get-url origin).Trim()
 if ($remote -notmatch '(github\.com[:/])Destiny-Dynasty/Modpack(\.git)?$') { throw 'Checkout origin is not the official modpack repository.' }
@@ -32,7 +34,9 @@ if ($LASTEXITCODE -eq 0) {
     $existing = $existingText | ConvertFrom-Json
     if (-not $existing.isDraft) { throw 'This release is already published; never replace its assets.' }
 } else {
-    & gh release create $build.tag --repo $build.repository --target main --draft --title "Destiny Modpacks $($build.version)" --notes "Variantes: $($build.variants -join ', ')." "--prerelease=$($build.version.Contains('-').ToString().ToLowerInvariant())"
+    $createArgs = @('release','create',$build.tag,'--repo',$build.repository,'--target','main','--draft','--title',"Destiny Modpacks $($build.version)",'--prerelease='+$build.version.Contains('-').ToString().ToLowerInvariant())
+    if ($notesFile) { $createArgs += @('--notes-file', "$prepared/$notesFile") } else { $createArgs += @('--notes', "Variantes: $($build.variants -join ', ').") }
+    & gh @createArgs
     if ($LASTEXITCODE) { throw 'Could not create release draft.' }
 }
 foreach ($asset in $build.assets) {
@@ -54,7 +58,9 @@ if ($LASTEXITCODE -or @($assets).Count -ne @($build.assets).Count) { throw 'Rele
 foreach ($asset in $build.assets) {
     if (@($assets | Where-Object {$_.name -eq $asset.name -and $_.size -eq $asset.size -and $_.digest -eq "sha256:$($asset.sha256)"}).Count -ne 1) { throw 'GitHub asset digest mismatch.' }
 }
-& gh release edit $build.tag --repo $build.repository --draft=false "--prerelease=$($build.version.Contains('-').ToString().ToLowerInvariant())"
+$editArgs = @('release','edit',$build.tag,'--repo',$build.repository,'--draft=false','--prerelease='+$build.version.Contains('-').ToString().ToLowerInvariant())
+if ($notesFile) { $editArgs += @('--notes-file', "$prepared/$notesFile") }
+& gh @editArgs
 if ($LASTEXITCODE) { throw 'Could not publish release; manifests remain unchanged.' }
 # Commit all variant manifests and the shared base together, after assets are public.
 Copy-Item -LiteralPath "$prepared/base-manifest.json" -Destination "$repo/base/manifest.json"

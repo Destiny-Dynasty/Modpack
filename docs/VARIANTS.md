@@ -99,9 +99,14 @@ Desde un checkout actualizado de Modpack, PowerShell 7 y GitHub CLI:
 
 ```powershell
 ./tools/Build-PackVariants.ps1 -RepositoryRoot . -PackDirectory 'E:/Pack-Normal' `
-  -ContentDirectory . -Version 2026.0.2-alpha -OutputDirectory 'E:/Builds/2026.0.2-alpha'
+  -ContentDirectory . -Version 2026.0.2-alpha -OutputDirectory 'E:/Builds/2026.0.2-alpha' `
+  -ReleaseNotesPath docs/RELEASE_NOTES-2026.0.2-alpha.md
 ./tools/Publish-PackVariants.ps1 -RepositoryRoot . -PreparedDirectory 'E:/Builds/2026.0.2-alpha'
 ```
+
+Incluye las notas con `-ReleaseNotesPath`: deben resumir los cambios principales,
+los requisitos para compilar y jugar, y el contenido de la release. El publicador
+usa esas notas en la descripción de GitHub.
 
 Omitir PackDirectory para regenerar usando el catálogo existente. Al cambiar el
 catálogo conservar la ruta estable de Destiny Dynasty para que su override siga aplicando;

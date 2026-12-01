@@ -7,6 +7,7 @@ param(
     [string]$ContentDirectory,
     [string]$SourceOverridesPath,
     [string]$ReleaseMetadataPath,
+    [string]$ReleaseNotesPath,
     [string]$Repository = 'Destiny-Dynasty/Modpack'
 )
 $ErrorActionPreference = 'Stop'
@@ -49,5 +50,11 @@ foreach ($folder in @("$output/base-build/release-assets", "$output/variants-bui
 }
 $build = @{repository=$Repository;tag=$tag;version=$Version;variants=@(Get-ChildItem -LiteralPath "$output/manifests" -File | ForEach-Object {$_.BaseName});assets=@()}
 $build.assets = @(Get-ChildItem -LiteralPath "$output/release-assets" -File | ForEach-Object { @{name=$_.Name;size=$_.Length;sha256=(Get-FileHash -LiteralPath $_.FullName).Hash.ToLowerInvariant()} })
+if ($ReleaseNotesPath) {
+    $notes = (Get-Content -LiteralPath $ReleaseNotesPath -Raw).Trim()
+    if (-not $notes) { throw 'Release notes cannot be empty.' }
+    [IO.File]::WriteAllText("$output/release-notes.md", "$notes`n", [Text.UTF8Encoding]::new($false))
+    $build.notesFile = 'release-notes.md'
+}
 [IO.File]::WriteAllText("$output/build.json", ($build | ConvertTo-Json -Depth 12), [Text.UTF8Encoding]::new($false))
 Write-Host "Prepared $($build.variants.Count) variants and $($build.assets.Count) shared assets at $output"
