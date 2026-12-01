@@ -34,7 +34,8 @@ if ($LASTEXITCODE -eq 0) {
     $existing = $existingText | ConvertFrom-Json
     if (-not $existing.isDraft) { throw 'This release is already published; never replace its assets.' }
 } else {
-    $createArgs = @('release','create',$build.tag,'--repo',$build.repository,'--target','main','--draft','--title',"Destiny Modpacks $($build.version)",'--prerelease='+$build.version.Contains('-').ToString().ToLowerInvariant())
+    $createArgs = @('release','create',$build.tag,'--repo',$build.repository,'--target','main','--draft','--title',"Destiny Modpacks $($build.version)")
+    if ($build.version.Contains('-')) { $createArgs += '--prerelease' }
     if ($notesFile) { $createArgs += @('--notes-file', "$prepared/$notesFile") } else { $createArgs += @('--notes', "Variantes: $($build.variants -join ', ').") }
     & gh @createArgs
     if ($LASTEXITCODE) { throw 'Could not create release draft.' }
@@ -58,7 +59,8 @@ if ($LASTEXITCODE -or @($assets).Count -ne @($build.assets).Count) { throw 'Rele
 foreach ($asset in $build.assets) {
     if (@($assets | Where-Object {$_.name -eq $asset.name -and $_.size -eq $asset.size -and $_.digest -eq "sha256:$($asset.sha256)"}).Count -ne 1) { throw 'GitHub asset digest mismatch.' }
 }
-$editArgs = @('release','edit',$build.tag,'--repo',$build.repository,'--draft=false','--prerelease='+$build.version.Contains('-').ToString().ToLowerInvariant())
+$editArgs = @('release','edit',$build.tag,'--repo',$build.repository,'--draft=false')
+if ($build.version.Contains('-')) { $editArgs += '--prerelease' }
 if ($notesFile) { $editArgs += @('--notes-file', "$prepared/$notesFile") }
 & gh @editArgs
 if ($LASTEXITCODE) { throw 'Could not publish release; manifests remain unchanged.' }
