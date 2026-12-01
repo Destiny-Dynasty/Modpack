@@ -44,6 +44,16 @@
       }
     },
     {
+      "path": "mods/voxy-port.jar",
+      "modId": "voxy",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "voxy-port",
+        "asset": "voxy-port-*.jar"
+      }
+    },
+    {
       "path": "mods/copycats-3.0.10+mc.1.20.1-fabric.jar",
       "modId": "copycats",
       "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/E0aagkjc/copycats-3.0.10%2Bmc.1.20.1-fabric.jar",

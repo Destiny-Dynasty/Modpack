@@ -1994,6 +1994,19 @@
       "sha256": "6a595ad90c3ab2cc9dfd25443aa404a7d18e91f84658d67123642de959c7f7a9"
     },
     {
+      "path": "mods/voxy-port.jar",
+      "modId": "voxy",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "voxy-port",
+        "asset": "voxy-port-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-voxy-port-0.2.15-port.1/voxy-port-0.2.15-port.1.jar",
+      "size": 90907376,
+      "sha256": "96d91285b1f1890152f8e507cdd813531d33c8383e9759f17a893a8fb4fbf574"
+    },
+    {
       "path": "mods/waterframes-FABRIC-mc1.20.1-v2.1.22.jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/80d026e5b976-waterframes-FABRIC-mc1.20.1-v2.1.22.jar",
       "size": 261974,
