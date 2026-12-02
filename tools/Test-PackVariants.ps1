@@ -14,8 +14,9 @@ function Release($Tag){@{draft=$false;prerelease=$false;tag_name=$Tag;assets=@(@
 Json "$root/releases.json" @{'Fixture/Custom@v1'=(Release 'v1');'Fixture/Custom@latest'=(Release 'v2')}
 $fixed=@{path='mods/pinned.jar';github=@{repository='Fixture/Custom';release='v1';asset='custom-*.jar'}}
 $latest=@{path='mods/live.jar';github=@{repository='Fixture/Custom';release='latest';asset='custom-*.jar'}}
-$normal=@{id='destiny';include=@($fixed,$latest)}
-$lite=@{id='destiny-lite';extends='destiny';exclude=@('mods/visual-*.jar');include=@('extras/lite/mods/performance.jar');overrides='overrides/lite'}
+$map=[ordered]@{id='map-voiomu';repository='Fixture/Assets';channel='map-voiomu'}
+$normal=@{id='destiny';include=@($fixed,$latest);dataPackages=@($map)}
+$lite=@{id='destiny-lite';extends='destiny';exclude=@('mods/visual-*.jar');include=@('extras/lite/mods/performance.jar');overrides='overrides/lite';dataPackages=@()}
 $staff=@{id='destiny-staff';extends='destiny';fabricLoaderVersion='0.16.14';include=@((Entry 'mods/staff.jar' 'staff' 'staff'))}
 function Write-Definitions {Json "$root/definitions/destiny.json" $normal;Json "$root/definitions/destiny-lite.json" $lite;Json "$root/definitions/destiny-staff.json" $staff}
 Write-Definitions
@@ -36,6 +37,14 @@ Assert (($b.files|Where-Object path -eq 'config/quality.txt').sha256 -ne ($a.fil
 Assert (($c.files|Where-Object path -eq 'mods/common.jar').url -eq ($a.files|Where-Object path -eq 'mods/common.jar').url) 'Shared base files reuse one URL across variants'
 Assert ($a.fabricLoaderVersion -eq '0.16.9' -and $b.fabricLoaderVersion -eq '0.16.9' -and $c.fabricLoaderVersion -eq '0.16.14') 'A variant can require a newer Fabric Loader without changing other variants'
 $staff.fabricLoaderVersion='bad';Write-Definitions;Reject 'invalid-loader-version';$staff.fabricLoaderVersion='0.16.14';Write-Definitions
+Assert ($a.dataPackages.Count -eq 1 -and $a.dataPackages[0].id -eq 'map-voiomu' -and $a.dataPackages[0].repository -eq 'Fixture/Assets' -and $a.dataPackages[0].channel -eq 'map-voiomu') 'A variant declares its data packages (the world map)'
+Assert ($c.dataPackages.Count -eq 1 -and $c.dataPackages[0].id -eq 'map-voiomu') 'Staff inherits the data packages of its parent'
+Assert (-not $b.PSObject.Properties['dataPackages']) 'An empty list removes inherited data packages (Lite) and the field is not written'
+Assert ($a.schemaVersion -eq 2 -and $c.schemaVersion -eq 2) 'Data packages do not raise the schema version'
+$normal.dataPackages=@(@{id='../map';repository='Fixture/Assets';channel='map'});Write-Definitions;Reject 'invalid-data-package-id'
+$normal.dataPackages=@(@{id='map';repository='Fixture/../Assets';channel='map'});Write-Definitions;Reject 'invalid-data-package-repository'
+$normal.dataPackages=@($map,$map);Write-Definitions;Reject 'duplicate-data-package'
+$normal.dataPackages=@($map);Write-Definitions
 $pin=$a.files|Where-Object path -eq 'mods/pinned.jar';$live=$a.files|Where-Object path -eq 'mods/live.jar'
 Assert ($pin.url -like '*/v1/*' -and -not $pin.github -and $pin.sha256 -eq $hash) 'Pinned releases compile into fixed, checksummed asset URLs'
 Assert ($a.schemaVersion -eq 2 -and $live.github.release -eq 'latest' -and $live.url -like '*/v2/*') 'Latest keeps its runtime policy alongside a verifiable publishing snapshot'

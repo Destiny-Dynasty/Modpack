@@ -102,6 +102,21 @@ function Get-Entry($Value) {
     if ($entry.url -notmatch '^https://' -or [long]$entry.size -lt 0 -or $entry.sha256 -notmatch '^[A-Fa-f0-9]{64}$') { throw "Invalid URL, size or checksum: $($entry.path)" }
     return $entry
 }
+# Large data packages the launcher downloads on Play (the baked world map): {id, repository, channel}. A variant inherits its parent's
+# list unless it declares its own ([] removes them). Same rules as the launcher's DataPackageService.ValidateReference.
+function Get-DataPackages($Packages, [string]$Id) {
+    $ids = @{}
+    foreach ($package in @($Packages)) {
+        if ($null -eq $package) { continue }
+        if ($package.id -notmatch '^[a-z0-9][a-z0-9_-]{0,63}$' -or $package.channel -notmatch '^[a-z0-9][a-z0-9_-]{0,63}$' -or
+            $package.repository -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$' -or @($package.repository.Split('/') | Where-Object { $_ -in @('.', '..') }).Count) {
+            throw "Invalid data package in ${Id}: $($package.id)"
+        }
+        if ($ids.ContainsKey($package.id)) { throw "Duplicate data package in ${Id}: $($package.id)" }
+        $ids[$package.id] = $true
+        [ordered]@{ id=$package.id; repository=$package.repository; channel=$package.channel }
+    }
+}
 function Get-Variant([string]$Id) {
     if ($resolved.ContainsKey($Id)) { return $resolved[$Id] }
     if ($resolving.ContainsKey($Id)) { throw "Variant inheritance cycle: $Id" }
@@ -159,6 +174,9 @@ function Get-Variant([string]$Id) {
         minecraftVersion=$base.minecraftVersion;fabricLoaderVersion=$loaderVersion;javaVersion=$base.javaVersion;
         files=@($files.Values | Sort-Object path) }
     if (@($result.files | Where-Object { $_.github }).Count) { $result.schemaVersion = 2 }
+    # Optional, without raising the schema: older launchers ignore it. Only written when there is something to download.
+    $dataPackages = @(Get-DataPackages $(if ($definition.ContainsKey('dataPackages')) { $definition.dataPackages } else { $parentManifest.dataPackages }) $Id)
+    if ($dataPackages.Count) { $result.dataPackages = $dataPackages }
     if ($result.files.Count -eq 0) { throw "Variant contains no files: $Id" }
     $resolved[$Id] = $result; $resolving.Remove($Id)
     return $result

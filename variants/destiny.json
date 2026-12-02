@@ -1,6 +1,13 @@
 {
   "enabled": true,
   "id": "destiny",
+  "dataPackages": [
+    {
+      "id": "map-voiomu",
+      "repository": "Destiny-Dynasty/Destiny-Assets",
+      "channel": "map-voiomu"
+    }
+  ],
   "exclude": [],
   "include": [
     {

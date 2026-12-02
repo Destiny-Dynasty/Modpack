@@ -3,6 +3,7 @@
   "overrides": [],
   "enabled": true,
   "id": "destiny-lite",
+  "dataPackages": [],
   "include": [
     {
       "path": "mods/destiny-dynasty-kingdoms-0.3.0-studio.12.jar",
