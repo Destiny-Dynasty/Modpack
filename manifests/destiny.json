@@ -1214,9 +1214,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.26.1/destiny-dynasty-0.26.1.jar",
-      "size": 39598993,
-      "sha256": "7322535bc9323163d6caac8c7b768e5181800647d6a592df2a2fcc5aedaed085"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.23.29/destiny-dynasty-0.23.29.jar",
+      "size": 39978750,
+      "sha256": "2ccfbda347db4a0097aef63a79bf5e9a657edbf131bd25e252d2cd0d47ea4cd8"
     },
     {
       "path": "mods/destinycraft.jar",
