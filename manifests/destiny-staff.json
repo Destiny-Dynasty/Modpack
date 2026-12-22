@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-alpha.11",
+  "version": "2026.0.1-alpha.12",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -1207,10 +1207,10 @@
       "sha256": "852ed8285baf3710314bd2d2f02aac619736f4201c0b14811b53af9f38cadbd1"
     },
     {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.27.jar",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.27/destinykingdoms-0.3.0-studio.27.jar",
-      "size": 65610672,
-      "sha256": "5634e85b4f9f3755bddec8aeff6cb8303d7fb57e265ac5f19facce5962e1f540",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.37.jar",
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.37/destinykingdoms-0.3.0-studio.37.jar",
+      "size": 75345563,
+      "sha256": "5a21113d7cda8a1041b56db9c55086a3daad6281ea06978ae8d921768a0814a0",
       "modId": "destinykingdoms"
     },
     {

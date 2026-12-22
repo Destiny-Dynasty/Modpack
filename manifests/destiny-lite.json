@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-alpha.11",
+  "version": "2026.0.1-alpha.12",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -334,10 +334,10 @@
       "sha256": "852ed8285baf3710314bd2d2f02aac619736f4201c0b14811b53af9f38cadbd1"
     },
     {
-      "path": "mods/destiny-dynasty-kingdoms-0.3.0-studio.12.jar",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-dynasty-kingdoms-lite-0.3.0-studio.12/dynasty-kingdoms-lite-0.3.0-studio.12.jar",
-      "size": 51971881,
-      "sha256": "c754844e27d7ac8eb62503ca5091541d4179636d55af30182d052c04b15429c2",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.37.jar",
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.37/destinykingdoms-0.3.0-studio.37.jar",
+      "size": 75345563,
+      "sha256": "5a21113d7cda8a1041b56db9c55086a3daad6281ea06978ae8d921768a0814a0",
       "modId": "destinykingdoms"
     },
     {
