@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-alpha.12",
+  "version": "2026.0.1-alpha.13",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -615,6 +615,12 @@
       "sha256": "577e5197918a3e253ae4d03359b835d9a352df2acc6e5b849161b5c17293487b"
     },
     {
+      "path": "mods/letsdo-beachparty-fabric-2.0.3 (DECORACIÓN).jar",
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/6410e6b4bffc-letsdo-beachparty-fabric-2.0.3.DECORACION.jar",
+      "size": 7420462,
+      "sha256": "2997630dc7dc158486acc4906ccc3e19e781f23e5f4216e028683ff472ee9653"
+    },
+    {
       "path": "mods/letsdo-bloomingnature-fabric-1.0.12 (AGRICULTURA).jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/40946f385438-letsdo-bloomingnature-fabric-1.0.12.AGRICULTURA.jar",
       "size": 4093239,
@@ -782,6 +788,12 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/98cf5d27e55e-obscuras_simple_storage-fabric-mc1.20.1-v5.1.1.jar",
       "size": 2673242,
       "sha256": "2190d3fcee846c24b1b849920ab11750d8972a7297d8081686acacf4386884c7"
+    },
+    {
+      "path": "mods/Obscure-API-16 (LIBRERÍA).jar",
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/148857a61956-Obscure-API-16.LIBRERIA.jar",
+      "size": 405700,
+      "sha256": "019e625a4f515b4faa65ae74b0bc16bc59fcc7534640bc7f76ad0f6e688de0d9"
     },
     {
       "path": "mods/OctoLib-FABRIC-0.5.0.1+1.20.1 (LIBRERÍA).jar",
