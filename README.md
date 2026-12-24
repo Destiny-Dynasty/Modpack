@@ -1,12 +1,12 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-alpha.15** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-alpha.16** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](https://github.com/Destiny-Dynasty/Modpack/releases/tag/modpack-2026.0.1-alpha.15)
+- [Release actual](https://github.com/Destiny-Dynasty/Modpack/releases/tag/modpack-2026.0.1-alpha.16)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
@@ -49,7 +49,7 @@ Reparar es la acción explícita para restaurar archivos modificados o borrados.
 
 Destiny Banking **1.0.0-rc.2** está disponible en las tres ediciones con Destiny Dynasty **0.24.1**. El launcher comprueba el canal `destiny-banking` al jugar. Para abrir el banco escribí `/banco` en el servidor.
 
-Las tres ediciones incluyen [Destiny Engine 0.3.0-alpha.4](https://github.com/Destiny-Dynasty/Mod-Releases/releases/tag/mod-destiny-engine-0.3.0-alpha.4). El launcher revisa el canal `destiny-engine` al jugar y administra `mods/destiny-engine.jar`. Si instalaste Engine manualmente, guardá el JAR anterior fuera de `mods/` antes de actualizar. Para consultar el modo y los contadores usá `/destinyclient status`. La integración con Destiny Bridge se ejecuta en el servidor. Para jugar alcanza con el modpack.
+Las tres ediciones incluyen [Destiny Engine 0.3.0-alpha.5](https://github.com/Destiny-Dynasty/Mod-Releases/releases/tag/mod-destiny-engine-0.3.0-alpha.5). El launcher revisa el canal `destiny-engine` al jugar y administra `mods/destiny-engine.jar`. Si instalaste Engine manualmente, guardá el JAR anterior fuera de `mods/` antes de actualizar. El staff puede abrir el panel de métricas con `/enginehud` y elegir entre Resumen, Ticks, Mundo y Cliente. Para consultar el modo y los contadores usá `/destinyclient status`. La integración con Destiny Bridge se ejecuta en el servidor. Para jugar alcanza con el modpack.
 
 ## Mantenimiento
 

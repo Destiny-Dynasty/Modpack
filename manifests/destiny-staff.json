@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-alpha.15",
+  "version": "2026.0.1-alpha.16",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -1248,9 +1248,9 @@
         "channel": "destiny-engine"
       },
       "modId": "destiny_engine",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-engine-0.3.0-alpha.4/destiny-engine-0.3.0-alpha.4.jar",
-      "size": 95150,
-      "sha256": "22e219be228ba1d8ef1a8cc8e2c2ce5f11b58180c418ae850eccb31f33d7662a"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-engine-0.3.0-alpha.5/destiny-engine-0.3.0-alpha.5.jar",
+      "size": 123821,
+      "sha256": "fb317cadb4fc27a815d1e301b40c7fdc541396308c0f28cf726ac892a89681f1"
     },
     {
       "path": "mods/destinycraft.jar",
