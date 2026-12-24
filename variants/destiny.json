@@ -41,6 +41,16 @@
       "modId": "destinybanking"
     },
     {
+      "path": "mods/destiny-engine.jar",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "asset": "destiny-engine-*.jar",
+        "release": "latest",
+        "channel": "destiny-engine"
+      },
+      "modId": "destiny_engine"
+    },
+    {
       "path": "mods/destinycraft.jar",
       "modId": "destinycraft",
       "github": {
