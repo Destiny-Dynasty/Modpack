@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-alpha.16",
+  "version": "2026.0.1-alpha.17",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -1222,9 +1222,9 @@
         "channel": "destiny-banking"
       },
       "modId": "destinybanking",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-banking-1.0.0-rc.2/destiny-banking-1.0.0-rc.2.jar",
-      "size": 99493,
-      "sha256": "53dc682523a8c98ae0cd5ee7a11d40e6c5109f6ee96fc8a359e82786aae7b609"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-banking-1.0.0-rc.3/destiny-banking-1.0.0-rc.3.jar",
+      "size": 4391013,
+      "sha256": "0942a7cbf29168d6fc95066d446d2a3e604cedeeb780dbbff3e54366cfc3e651"
     },
     {
       "path": "mods/destiny-dynasty.jar",
