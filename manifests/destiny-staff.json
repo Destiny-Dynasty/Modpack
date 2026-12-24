@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-alpha.17",
+  "version": "2026.0.1-beta.18",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -1251,6 +1251,19 @@
       "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-engine-0.3.0-alpha.5/destiny-engine-0.3.0-alpha.5.jar",
       "size": 123821,
       "sha256": "fb317cadb4fc27a815d1e301b40c7fdc541396308c0f28cf726ac892a89681f1"
+    },
+    {
+      "path": "mods/destiny-ui.jar",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "asset": "destiny-ui-*.jar",
+        "release": "latest",
+        "channel": "destiny-ui"
+      },
+      "modId": "destinyui",
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-ui-0.1.17/destiny-ui-0.1.17.jar",
+      "size": 6676321,
+      "sha256": "8a9280d17b6b759da85ff54e9cd2dd0c5f9d41df644a1549809610df67eb4440"
     },
     {
       "path": "mods/destinycraft.jar",
