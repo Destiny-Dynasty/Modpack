@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-alpha.13",
+  "version": "2026.0.1-alpha.14",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -341,6 +341,19 @@
       "modId": "destinykingdoms"
     },
     {
+      "path": "mods/destiny-banking.jar",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "asset": "destiny-banking-*.jar",
+        "release": "latest",
+        "channel": "destiny-banking"
+      },
+      "modId": "destinybanking",
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-banking-1.0.0-rc.2/destiny-banking-1.0.0-rc.2.jar",
+      "size": 99493,
+      "sha256": "53dc682523a8c98ae0cd5ee7a11d40e6c5109f6ee96fc8a359e82786aae7b609"
+    },
+    {
       "path": "mods/destiny-dynasty.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -349,9 +362,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.23.29/destiny-dynasty-0.23.29.jar",
-      "size": 39978750,
-      "sha256": "2ccfbda347db4a0097aef63a79bf5e9a657edbf131bd25e252d2cd0d47ea4cd8"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.1/destiny-dynasty-0.24.1.jar",
+      "size": 34976456,
+      "sha256": "a29057d8fb00d174a2550675b132a9377ad1323a7a350937c41c3c129987b880"
     },
     {
       "path": "mods/destinycraft.jar",

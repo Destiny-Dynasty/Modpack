@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packId": "destiny",
-  "version": "2026.0.1-alpha.13",
+  "version": "2026.0.1-alpha.14",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -1102,9 +1102,9 @@
     },
     {
       "path": "mods/destiny-dynasty.jar",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.1.1/destiny-dynasty-0.1.1.jar",
-      "size": 24179474,
-      "sha256": "ed6303391b50bdbe6841e82987a773516438d5cd047f05a0c7e758b97da49dba",
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.1/destiny-dynasty-0.24.1.jar",
+      "size": 34976456,
+      "sha256": "a29057d8fb00d174a2550675b132a9377ad1323a7a350937c41c3c129987b880",
       "modId": "destinydynasty"
     },
     {
