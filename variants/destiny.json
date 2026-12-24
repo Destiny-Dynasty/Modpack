@@ -51,6 +51,16 @@
       "modId": "destiny_engine"
     },
     {
+      "path": "mods/destiny-ui.jar",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "asset": "destiny-ui-*.jar",
+        "release": "latest",
+        "channel": "destiny-ui"
+      },
+      "modId": "destinyui"
+    },
+    {
       "path": "mods/destinycraft.jar",
       "modId": "destinycraft",
       "github": {
