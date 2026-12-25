@@ -197,7 +197,7 @@
   ],
   "overrides": [
     {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.37.jar",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.2.jar",
       "modId": "destinykingdoms",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
