@@ -197,6 +197,26 @@
   ],
   "overrides": [
     {
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.37.jar",
+      "modId": "destinykingdoms",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destinykingdoms",
+        "asset": "destinykingdoms-*.jar"
+      }
+    },
+    {
+      "path": "mods/destinygremio-1.3.4-client.jar",
+      "modId": "destinygremio",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destinygremio-client",
+        "asset": "destinygremio-client-*.jar"
+      }
+    },
+    {
       "path": "mods/destiny-dynasty.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
