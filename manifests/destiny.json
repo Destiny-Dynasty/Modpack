@@ -1245,6 +1245,19 @@
       "sha256": "fb317cadb4fc27a815d1e301b40c7fdc541396308c0f28cf726ac892a89681f1"
     },
     {
+      "path": "mods/destiny-stellarity-create.jar",
+      "modId": "destiny_stellarity_create",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-stellarity-create",
+        "asset": "destiny-stellarity-create-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-stellarity-create-1.0.0%2B1.20.1/destiny-stellarity-create-1.0.0-1.20.1.jar",
+      "size": 3381,
+      "sha256": "3a324052aa6308a05a0e12b93b5c465a8d8cbacddba7f0d0f39ef0ac1ee30616"
+    },
+    {
       "path": "mods/destiny-ui.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
