@@ -81,6 +81,16 @@
       }
     },
     {
+      "path": "mods/destiny-stellarity-create.jar",
+      "modId": "destiny_stellarity_create",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-stellarity-create",
+        "asset": "destiny-stellarity-create-*.jar"
+      }
+    },
+    {
       "path": "mods/voxy-port.jar",
       "modId": "voxy",
       "github": {
