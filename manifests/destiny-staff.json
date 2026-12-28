@@ -681,7 +681,7 @@
       "sha256": "4eeb34cf65b813fdd6d134123de2b285d1244d53d22497ee1677925494d0ab2d"
     },
     {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.2.jar",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.3.jar",
       "modId": "destinykingdoms",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -689,9 +689,9 @@
         "channel": "destinykingdoms",
         "asset": "destinykingdoms-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.38-bridge.p0.2/destinykingdoms-0.3.0-studio.38-bridge.p0.2.jar",
-      "size": 75447384,
-      "sha256": "599128b2a688d727dfe35c4c0e4cf78abcc4e36eca94083dfa99ea14583675f5"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.38-bridge.p0.3/destinykingdoms-0.3.0-studio.38-bridge.p0.3.jar",
+      "size": 75461294,
+      "sha256": "39858bc37268093178cf662557189460ad987fcbd0e2a05f89a0019e60d9a5e6"
     },
     {
       "path": "mods/destiny-dynasty.jar",
