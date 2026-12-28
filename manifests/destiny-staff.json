@@ -1187,6 +1187,23 @@
       "sha256": "946e6c8a5b5969b5303c43f49c79319cce18eba3d61aa3d9fefd88e82e75944d"
     },
     {
+      "path": "mods/destiny-aeronautics-manager.jar",
+      "modId": "destiny_aeronautics_manager",
+      "requires": [
+        "sable",
+        "aeronautics"
+      ],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-aeronautics-manager",
+        "asset": "destiny-aeronautics-manager-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-aeronautics-manager-1.4.0%2B1.20.1/destiny-aeronautics-manager-1.4.0-1.20.1.jar",
+      "size": 198433,
+      "sha256": "177f40463da63ee97d83d0e66c8666380c2613539ab44719df17ef643d9f17ed"
+    },
+    {
       "path": "mods/destiny-axiom-tools-0.4.0-alpha.2.jar",
       "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/8e5dd5ea2996b6be8c89a4b31aa276fa7d4a0c20/artifacts/destiny-axiom-tools-0.4.0-alpha.2.jar",
       "size": 200982,

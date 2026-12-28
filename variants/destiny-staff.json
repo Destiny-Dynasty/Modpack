@@ -7,6 +7,17 @@
   ],
   "include": [
     {
+      "path": "mods/destiny-aeronautics-manager.jar",
+      "modId": "destiny_aeronautics_manager",
+      "requires": ["sable", "aeronautics"],
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-aeronautics-manager",
+        "asset": "destiny-aeronautics-manager-*.jar"
+      }
+    },
+    {
       "path": "mods/Axiom-6.1.5-for-MC1.20.1.jar",
       "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/rhzVjv9n/Axiom-6.1.5-for-MC1.20.1.jar",
       "size": 47142832,

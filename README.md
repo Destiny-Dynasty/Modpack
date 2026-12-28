@@ -42,6 +42,11 @@ Cinematic Interactions está incluido en Destiny y Staff mediante el canal propi
 Staff incluye Destiny Axiom Tools **0.4.0-alpha.2** y mantiene Axiom **6.1.5** y The Mighty Architectury **2.1.1** para Fabric 1.20.1,
 sin actualizaciones flotantes de esos dos mods.
 
+Solo Destiny Staff instala [Destiny Aeronautics Manager](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-aeronautics-manager.json).
+El launcher comprueba su canal `latest` al jugar y administra `mods/destiny-aeronautics-manager.jar`.
+Si tienes una copia manual con otro nombre, muévela fuera de `mods` antes de actualizar.
+El panel `/flota` requiere el mod en el servidor y permisos de administración.
+
 Alpha.7 añade Create Cobblestone **1.5.1**, y fija Create Big Cannons **5.11.4**,
 Create: Copycats+ **3.0.10** y Create Deco **2.0.1** a sus archivos upstream concretos.
 Copycats, Big Cannons y Deco no usan `latest`; cambiar estas versiones requiere editar
