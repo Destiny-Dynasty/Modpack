@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-beta.21",
+  "version": "2026.0.1-beta.22",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -53,564 +53,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/73e6cc37b40d-indigo-renderer.properties",
       "size": 290,
       "sha256": "292afc4ac98fd3aa798428ef609bc0a38712294faff7f0da50209a2ece5241e8"
-    },
-    {
-      "path": "config/fancymenu/assets/16x16.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/839865d991f0-16x16.png",
-      "size": 925,
-      "sha256": "e5e85e40d033d76f1cba1ee107225f16f7f2ab50e317a890be1de201dac357c8"
-    },
-    {
-      "path": "config/fancymenu/assets/2025-07-05_14.27.30.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5319b255c84b-2025-07-05_14.27.30.png",
-      "size": 1804896,
-      "sha256": "c0dc3cfbc1eec9429ad389367135c245bd9f37abe17a7368e013b3554ff3799e"
-    },
-    {
-      "path": "config/fancymenu/assets/2025-11-16_20.07.34.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/373f9fd3e449-2025-11-16_20.07.34.png",
-      "size": 2781436,
-      "sha256": "e86acce82d4d2cc61c7fee203c12202d3e9ef968cd0fb63600e4e3b64c0dbf7b"
-    },
-    {
-      "path": "config/fancymenu/assets/2025-11-17_23.15.24.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/373f9fd3e449-2025-11-16_20.07.34.png",
-      "size": 2781436,
-      "sha256": "e86acce82d4d2cc61c7fee203c12202d3e9ef968cd0fb63600e4e3b64c0dbf7b"
-    },
-    {
-      "path": "config/fancymenu/assets/2026-08-13_14.34.39.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/bb0933a62c1a-2026-08-13_14.34.39.png",
-      "size": 11511380,
-      "sha256": "1e598d0fb6d97963d080b3f5f47e9dca548d0a166c8dea47812e8168044324af"
-    },
-    {
-      "path": "config/fancymenu/assets/32x32.icns",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7e8b5fb8447e-32x32.icns",
-      "size": 142417,
-      "sha256": "8f622b9e5c6af7cdf7188ca70d202d4e0a63cd07b98ec785b57e3a56595d3f97"
-    },
-    {
-      "path": "config/fancymenu/assets/32x32.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/ee37be3ed9e3-32x32.png",
-      "size": 3007,
-      "sha256": "e3d9d6c9423a992e27bd490817a54e9799d1239f75679f40c30ef9a5d195b78b"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_cambio_de_cuenta.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/32aa0b7931a2-boton_cambio_de_cuenta.png",
-      "size": 1627261,
-      "sha256": "f3b7ce01cc6a611f28db47de424d22b0240a7df9a7e774986c7672ff017d1223"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_de_multijugador_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/2adc23b97ab6-boton_de_multijugador_mantener.png",
-      "size": 1279712,
-      "sha256": "4bb57c8626fa7b5ac89298280c06b43600d94d45d06b63893133141ef3baa7e2"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_de_multijugador.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/83be414fe9ca-boton_de_multijugador.png",
-      "size": 1131144,
-      "sha256": "968f132a0a784a65cea5ef6b74fb5acabdd6f41526df95b31f36ecdbf2264233"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_de_un_jugador_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9fd88433d3f8-boton_de_un_jugador_mantener.png",
-      "size": 1280501,
-      "sha256": "68020aeb1e2467068f8cee31da55cc87df02476155feb1f9ea0d964004a217be"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_de_un_jugador.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/23adc9725600-boton_de_un_jugador.png",
-      "size": 1131247,
-      "sha256": "eab3965843d18e87fb7f44e5bb472331f6947c2c0fec3fdbb4f5d24af68d8030"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_jugar_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e465eba3feb7-boton_jugar_mantener.png",
-      "size": 853920,
-      "sha256": "87db287cb33015b7e87ba6b77489285c8670daa9f90528c7cd0d8878fac9e627"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_jugar.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/b5e1cbde941d-boton_jugar.png",
-      "size": 706229,
-      "sha256": "199774f891e5a93ee3ca25117062fb505da9e13522eb09c4d8c35ce7aab20d70"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_mods_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/a5cc823c991c-boton_mods_mantener.png",
-      "size": 862095,
-      "sha256": "1ec9d624906255d39fa3ac277a977dc027a8fd9712281598604f5dcc88f45b37"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_mods.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/1201211395a5-boton_mods.png",
-      "size": 708929,
-      "sha256": "d357b98d8f5ddad6dbd9b62c4ac7d9308bf82d9e711c5288320026d6ba132167"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_opciones_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/6057513df7a3-boton_opciones_mantener.png",
-      "size": 866410,
-      "sha256": "27218b74ba3bef4addb273f0fe6f7161bc334fd41eb5f70088821809b5c45cf2"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_opciones.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/046e55d053cd-boton_opciones.png",
-      "size": 716886,
-      "sha256": "788439b6357fbfcdf783b34056c2000cd4e16576ec4774539a525aec566e0e51"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_danos_tu_opinion_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/3614265aeaff-boton_pausa_danos_tu_opinion_mantener.png",
-      "size": 100709,
-      "sha256": "0ae248b469b72cf42a94e392cd1f0140beb898ae2c11b7746c23e814fda74db6"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_danos_tu_opinion.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/18a5aa6c8514-boton_pausa_danos_tu_opinion.png",
-      "size": 74116,
-      "sha256": "470d63e04480880fe20eb94c372fb3062cb6a83073a456dea3bbc5ac6dd3ebd4"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_denunciar_jugador_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/a6db0d0fe87f-boton_pausa_denunciar_jugador_mantener.png",
-      "size": 101583,
-      "sha256": "2827e165bcf76d649a172028d35870cbf57bdebed9a4e816edf80a46297640d2"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_denunciar_jugador.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/231677ce2cdd-boton_pausa_denunciar_jugador.png",
-      "size": 74512,
-      "sha256": "8e5ed116de14efc87c66eddd3c1385299ce15478f4a6e0082473929df628e96b"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_desconectarse_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d2f1fd72a1b6-boton_pausa_desconectarse_mantener.png",
-      "size": 182818,
-      "sha256": "0b3e40ae07c2b52a4d0ea213981e9ffe78132bd86d9425d96786810269c9333f"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_desconectarse.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/78777b6b3c78-boton_pausa_desconectarse.png",
-      "size": 137007,
-      "sha256": "f0986067eda41ecd7839fa507551b48c8bbdcc4023f433739087fa1e42c6ebc8"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_estadisticas_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/32d4cc3aea26-boton_pausa_estadisticas_mantener.png",
-      "size": 100566,
-      "sha256": "356d96a0573213398f92cb94e049e5d479670759be43f7bc7688a9e6a68d9376"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_estadisticas.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d4bba5844522-boton_pausa_estadisticas.png",
-      "size": 73874,
-      "sha256": "e777d764d8e6936fab68b45224b46d418ac60d12ab6a5135c19bc0efe8e014d7"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_largo_blank_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7ca2d7dd9747-boton_pausa_largo_blank_mantener.png",
-      "size": 178040,
-      "sha256": "c2576dbbace83ce7ecd5a37f95793937be0acacce2c8254dfad8a7d2661d3820"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_largo_blank.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9cbead967068-boton_pausa_largo_blank.png",
-      "size": 132008,
-      "sha256": "0286b444e6b545cea6d2cf79cbde4c9e9524a5f8efcaeee8fbd89203c0423377"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_medio_blank_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/930d77decbc5-boton_pausa_medio_blank_mantener.png",
-      "size": 99534,
-      "sha256": "0f71fa820160724b00072b9e0fb77c23f5718e34792e50b4118c59a3bdc7c41e"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_medio_blank.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/04fa06ac6514-boton_pausa_medio_blank.png",
-      "size": 71506,
-      "sha256": "42246e1abbb7eb0577c9cc1f8b5cef5c0bcd7f91e59db3f77332d8ce117e3de9"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_mods_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d3fd91d9177d-boton_pausa_mods_mantener.png",
-      "size": 100270,
-      "sha256": "052c94decd33ca182f556cc633e01452a3c30eabda2c9607351ea671524a5f9b"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_mods.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7eb28745f9f0-boton_pausa_mods.png",
-      "size": 73395,
-      "sha256": "08b0ef37045177ddcda5a10e0fee3524bdf7cba786583633a01eb65a12b3dd70"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_opciones_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/577858c53603-boton_pausa_opciones_mantener.png",
-      "size": 100397,
-      "sha256": "c64b9a6449b0523e6a9cfc0763dfc505e3df499f03e67fd04d19a3ef821dcd85"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_opciones.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/891a3be02d55-boton_pausa_opciones.png",
-      "size": 73645,
-      "sha256": "e7268a341eacf77f85ccc1e23b094896ca0f3fae9b21c303d7ab2f9d224934ee"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_progresos_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e90f09d2f079-boton_pausa_progresos_mantener.png",
-      "size": 99699,
-      "sha256": "38f211abe286f3e89e101ee39cd92a76dc9dc2882859a709017598fe63fa5d70"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_progresos.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e4764a5cafad-boton_pausa_progresos.png",
-      "size": 73358,
-      "sha256": "473e7ab546f31432328882c62439ac01fc1d90d70d3599ada27e83a43f54fe63"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_volver_al_juego_mantener.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/98f29d224508-boton_pausa_volver_al_juego_mantener.png",
-      "size": 182260,
-      "sha256": "af4855934b5600b92d29a5b5b9739c596830a8c3bab3b76b2365c7a9c60900d0"
-    },
-    {
-      "path": "config/fancymenu/assets/boton_pausa_volver_al_juego.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/b0b2ad87bee1-boton_pausa_volver_al_juego.png",
-      "size": 136439,
-      "sha256": "839ad5cebbc8a2f7d55e2e9e99e21861d02122f72d62c2dfb0034f1c394d1a94"
-    },
-    {
-      "path": "config/fancymenu/assets/destiny_inventory_band.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/6d05b041b92c-destiny_inventory_band.png",
-      "size": 4859,
-      "sha256": "2e5379b31e171a2b7f977d446483c19aa268d34d594b8f074444eaac31c0ed55"
-    },
-    {
-      "path": "config/fancymenu/assets/destiny_titulo.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5765673812c8-destiny_titulo.png",
-      "size": 1618458,
-      "sha256": "4aa70a3dfc740414a19d857475020f1b6e5f6d3c656cdbd15b36643f4926beea"
-    },
-    {
-      "path": "config/fancymenu/assets/destinymenu.ogg",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9cbd7603d8d4-destinymenu.ogg",
-      "size": 1667876,
-      "sha256": "febd039979160493c9b912acb1f4b48ebd3f89f41210d99f8622730e6238e5a9"
-    },
-    {
-      "path": "config/fancymenu/assets/dynasty_button_base.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/35d849b8f480-dynasty_button_base.png",
-      "size": 1526,
-      "sha256": "f213bb140bc954bd6fd67906eaf0e1c9499d5326e9925d1b11371e6cd4beadda"
-    },
-    {
-      "path": "config/fancymenu/assets/dynasty_button_hover.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e38f5d90e4fc-dynasty_button_hover.png",
-      "size": 1519,
-      "sha256": "bdc70d8666a42a12762a94cea7e03242d6663d000fb9514696335db05e81b633"
-    },
-    {
-      "path": "config/fancymenu/assets/dynasty_button_inactive.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/c9a27161c7a3-dynasty_button_inactive.png",
-      "size": 1609,
-      "sha256": "ac54480409aa880298716164e0bd2e00b9e5bff782f1a8ad4105130691f3e24a"
-    },
-    {
-      "path": "config/fancymenu/assets/dynasty_slot_selected.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/155562a94d2a-dynasty_slot_selected.png",
-      "size": 146,
-      "sha256": "9b7680098c194155a4b27d46d39b0c2bcba625c0394c64433326c44e39b97ef2"
-    },
-    {
-      "path": "config/fancymenu/assets/dynasty_slot.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/4f793b0bcb20-dynasty_slot.png",
-      "size": 135,
-      "sha256": "034149846e9ea39f2e9eaea47a88b72e8da30ca10e64f2f17f74fa2c23d23482"
-    },
-    {
-      "path": "config/fancymenu/assets/efectorayo.ogg",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d93bf61833af-efectorayo.ogg",
-      "size": 314379,
-      "sha256": "fe67bfd02b7c7beb1d15b783842a5101765e1ded7bef3cb07baa3088f9c3b108"
-    },
-    {
-      "path": "config/fancymenu/assets/fondo.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/ad0bd48aea10-fondo.png",
-      "size": 7145702,
-      "sha256": "4091b5a704d581ef72c1359fac76673f7918721bed30b1371b4f04d10071c2d7"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_cuenta_click.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/ca2caacc5b29-icono_cuenta_click.png",
-      "size": 2168443,
-      "sha256": "adcaf0fab6104a898bd1eab0d5bdf0d9b3c0709c2bb2988f8b4e047c062a0775"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_discord_click.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/679cee9498aa-icono_discord_click.png",
-      "size": 11085406,
-      "sha256": "9223e6c1b7f15e14bcfed355e71b8de524bb01706fb5777b0510c0f5ce5b31e8"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_discord.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/2dcf14246032-icono_discord.png",
-      "size": 4189692,
-      "sha256": "86ac4cdd362c8024d4d858b483e25649ae42878fb14dc2b7797d2395f54221b6"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_ig_click.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/46a62f15948b-icono_ig_click.png",
-      "size": 3247193,
-      "sha256": "a39c4c7be361efdb02933b9180838dfe3f3bdc31f6c34b2c41fdce1f996869cd"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_ig.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/bb20a5081a47-icono_ig.png",
-      "size": 2675098,
-      "sha256": "681fc3da3f06932d0952a5305a5cf2072231a81738b154a199cc0948d0f90468"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_yt_click.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/91aed61de9d7-icono_yt_click.png",
-      "size": 9292576,
-      "sha256": "fdbc626d9b33ff45fd78d178a1ff8b99033163d38cb9475a9ae6cd2b0f5a14e9"
-    },
-    {
-      "path": "config/fancymenu/assets/icono_yt.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/cd50466712d7-icono_yt.png",
-      "size": 2541805,
-      "sha256": "2fbcddb6f2b51bf6fdfd52bdae9f90a168413690c49f3f5350c9eccb4b1d5d60"
-    },
-    {
-      "path": "config/fancymenu/assets/jugar.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f879e1a8afa6-jugar.png",
-      "size": 478062,
-      "sha256": "f55308a0a0a8fabcb141d54b116594780b98a4417e9df154d958f3d426ada6d1"
-    },
-    {
-      "path": "config/fancymenu/assets/logo_destiny_dinasty.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/da177b68796b-logo_destiny_dinasty.png",
-      "size": 2580793,
-      "sha256": "f1753cbc6955eb963b8893e4a17c1a4fadb38ddef3fd90259d00a8c26a82f1df"
-    },
-    {
-      "path": "config/fancymenu/assets/Nuevo proyecto.ogg",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/0b7781808c3c-Nuevo.proyecto.ogg",
-      "size": 3772777,
-      "sha256": "e7d95afd4bab54a12bc362fc10c9c7ceb08e2e61af674ccb47d9c0a485e6ac77"
-    },
-    {
-      "path": "config/fancymenu/assets/priest_spell_book_fixed_preview.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/1508fd20ac39-priest_spell_book_fixed_preview.png",
-      "size": 1471,
-      "sha256": "5a3b8d4f1af9dff9cea15a0c266c435623b3db9c168ae30ca3fb58ae85503a99"
-    },
-    {
-      "path": "config/fancymenu/assets/rayo.ogg",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9ec6d88772b0-rayo.ogg",
-      "size": 487378,
-      "sha256": "7b0aafc065df14c472453161674f891e3348e4764819202867e85b40d9fbb222"
-    },
-    {
-      "path": "config/fancymenu/assets/rectangulo.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/654a7fe3bfbb-rectangulo.png",
-      "size": 19319,
-      "sha256": "e6d4e6f8d9fc91cb8d58e4fcd408a8ca370e63289248695cdad14491ffb3ecc3"
-    },
-    {
-      "path": "config/fancymenu/assets/tienda_click.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/750b0746279d-tienda_click.png",
-      "size": 5013788,
-      "sha256": "a66f13a2d587473ef8b92c852afbedbffc31c21e385a7c3804920d792accf73f"
-    },
-    {
-      "path": "config/fancymenu/assets/tienda.png",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/cc84def1b382-tienda.png",
-      "size": 6260310,
-      "sha256": "42f60e4ff35ae3a23b709e12faeb64e0724d356f08215e15e5ccfd04b2fc9793"
-    },
-    {
-      "path": "config/fancymenu/audio_element_controller_metas.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/66691a065cfa-audio_element_controller_metas.json",
-      "size": 323,
-      "sha256": "3e3f713101adde1b98c55dfa01d601c787c3f3d425f1303273edc2e657bf49ae"
-    },
-    {
-      "path": "config/fancymenu/custom_gui_screens.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/607ac2d759b9-custom_gui_screens.txt",
-      "size": 557,
-      "sha256": "61994ebfe02bfc55ce818880982ae744a876771fa7691d4c6c30ddde0989a1d3"
-    },
-    {
-      "path": "config/fancymenu/customizablemenus.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7ad516ff74ac-customizablemenus.txt",
-      "size": 375,
-      "sha256": "683b4624659c43f367ee49ed68c02da7d5eab17d80078f5a5d32946ef088e41a"
-    },
-    {
-      "path": "config/fancymenu/customization/connect_screen_layout_destiny.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/9db4757f6060-connect_screen_layout_destiny.txt",
-      "size": 7627,
-      "sha256": "5190187329b781f7ba4fde9b30c86906110872006d31b4ee1e721dbc226e0fcd"
-    },
-    {
-      "path": "config/fancymenu/customization/creative_inventory_destiny_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/e4eee1b17e7d-creative_inventory_destiny_layout.txt",
-      "size": 15800,
-      "sha256": "30d7e3369b1fb3fd5c63127f05b52a1eb304c55bb35c95f2627a905531f55983"
-    },
-    {
-      "path": "config/fancymenu/customization/destiny_dinasty_mainmenu.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5889f2b2c397-destiny_dinasty_mainmenu.txt",
-      "size": 2004,
-      "sha256": "5a33da018d26faff6d6b1984bb8621339949d7fa3d92e496bfd42b2b6691538c"
-    },
-    {
-      "path": "config/fancymenu/customization/fancymenu_layout.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d03a8ee047ad-fancymenu_layout.json",
-      "size": 2899,
-      "sha256": "d72147f56e0367c1e8028d76919b42802b3869d33dd92a2e1026c2a5b5e8ee2d"
-    },
-    {
-      "path": "config/fancymenu/customization/inventory_screen_destiny_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/7282d7b2ead6-inventory_screen_destiny_layout.txt",
-      "size": 20399,
-      "sha256": "0981e67af797f3f7ee9ff1f2312ccac5228747104aa317e13c7a42191ce2c8c8"
-    },
-    {
-      "path": "config/fancymenu/customization/inventory_screen_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/c6f637d66fa8-inventory_screen_layout.txt",
-      "size": 26257,
-      "sha256": "a8a79bb2d59595f8360dd406dc1e8e572e3dfb15add8b15b0a5bd70cebc67496"
-    },
-    {
-      "path": "config/fancymenu/customization/join_multiplayer_screen_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/a9588f9bd192-join_multiplayer_screen_layout.txt",
-      "size": 35793,
-      "sha256": "8b61319f1905e87aa2abac653e56085e53dde085cf45a30f4323ae9d99d44299"
-    },
-    {
-      "path": "config/fancymenu/customization/pause_screen_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/6e8dddcd259d-pause_screen_layout.txt",
-      "size": 50225,
-      "sha256": "40186d8630b0d65c9a6d196408a0d96b24bace42f4e40376e88dc044ac9b3719"
-    },
-    {
-      "path": "config/fancymenu/customization/receiving_level_screen_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/4b52e5a1fcb3-receiving_level_screen_layout.txt",
-      "size": 15099,
-      "sha256": "08c4bb530e8d8482917cc4b8762ebcfb182fc9158f6929d3f84d4706b39df27f"
-    },
-    {
-      "path": "config/fancymenu/customization/title_screen_layout.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/4eda34f1549c-title_screen_layout.txt",
-      "size": 97515,
-      "sha256": "1942fcbd35277b463b005bea36723261774a18bdb62267e98941694e3015fa55"
-    },
-    {
-      "path": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f3243a1b5c3e-element_layer_control.lewidget",
-      "size": 201,
-      "sha256": "fd13f454627bdfc1dc881da01d8030f95b57745de353115c7df9b4cccbbf1003"
-    },
-    {
-      "path": "config/fancymenu/layouts/fancymenu_layout.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d03a8ee047ad-fancymenu_layout.json",
-      "size": 2899,
-      "sha256": "d72147f56e0367c1e8028d76919b42802b3869d33dd92a2e1026c2a5b5e8ee2d"
-    },
-    {
-      "path": "config/fancymenu/legacy_checklist.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/ab9619fa6024-legacy_checklist.txt",
-      "size": 42,
-      "sha256": "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
-    },
-    {
-      "path": "config/fancymenu/normalized_scroll_screens.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/ef4b540fda49-normalized_scroll_screens.json",
-      "size": 53,
-      "sha256": "619e32d8ac9a93d8ecf767482a82625418f3fbff9dfc219d3a114807516d6c84"
-    },
-    {
-      "path": "config/fancymenu/options.txt",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f425543f6f69-options.txt",
-      "size": 4557,
-      "sha256": "69675f9c4fea2f2150640995cb4827ea938a3acb6e65b2c8b5e14a6eb2132872"
-    },
-    {
-      "path": "config/fancymenu/options.txt.broken_global_hud_20260716_rollback",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/acf6de6ce9ec-options.txt.broken_global_hud_20260716_rollback",
-      "size": 4923,
-      "sha256": "54e918eea870aacda0ad8d3da1a704b9c8c0cd1083aeaf402f39232ca8b16a96"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/cherry_blossom.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f15fb7bd4f21-cherry_blossom.json",
-      "size": 9349,
-      "sha256": "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/cozy_campfire.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/2dae0cf575b6-cozy_campfire.json",
-      "size": 9347,
-      "sha256": "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/dark_high_contrast.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/d43d46cda5b3-dark_high_contrast.json",
-      "size": 9359,
-      "sha256": "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/dark.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/4e830b2d093a-dark.json",
-      "size": 9329,
-      "sha256": "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/light_high_contrast.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/52306bb7c5a0-light_high_contrast.json",
-      "size": 9361,
-      "sha256": "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/light.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/37e6b2eec912-light.json",
-      "size": 9331,
-      "sha256": "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/pumpkin_soup.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/cd2c4a3f2a5e-pumpkin_soup.json",
-      "size": 9345,
-      "sha256": "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/purple_void.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/78be60988e5c-purple_void.json",
-      "size": 9343,
-      "sha256": "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
-    },
-    {
-      "path": "config/fancymenu/ui_themes/spooky_season.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/b79bc3ec7d0c-spooky_season.json",
-      "size": 9347,
-      "sha256": "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
-    },
-    {
-      "path": "config/fancymenu/user_variables.db",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f704f3f66709-user_variables.db",
-      "size": 23,
-      "sha256": "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-    },
-    {
-      "path": "config/fancymenu/video_element_controller_metas.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/1b3738d137a8-video_element_controller_metas.json",
-      "size": 1026,
-      "sha256": "135e37d2e172edb380141fbd1f0e04a0dc5217ebb76f2c10397daf0c13f5667c"
     },
     {
       "path": "config/ferritecore-mixin.toml",
@@ -849,9 +291,22 @@
         "repository": "Destiny-Dynasty/Mod-Releases",
         "channel": "aeronautics"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-aeronautics-1.3.2%2Bfabric.1.20.1.2/aeronautics-1.3.2-fabric.1.20.1.2.jar",
-      "size": 2982260,
-      "sha256": "8844b49013e300cc2a93506b6207cb8f6c05ceb7d34c617fdca5b0d54dd260a4"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-aeronautics-1.3.2%2Bfabric.1.20.1.14/aeronautics-1.3.2-fabric.1.20.1.14.jar",
+      "size": 30104672,
+      "sha256": "6a19ab335731774f028f4e61294914ace81d64d945e35634a9f66fc332238a89"
+    },
+    {
+      "path": "mods/aeroworks.jar",
+      "modId": "aeroworks",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "aeroworks",
+        "asset": "aeroworks-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-aeroworks-1.5.0-fabric.1.20.1.2/aeroworks-1.5.0-fabric.1.20.1.2.jar",
+      "size": 756556,
+      "sha256": "d031fd1b572072a0494e7e3bc8fb035e5fc00ecd6497e54f285a592c4e7c4f13"
     },
     {
       "path": "mods/alexsmobsfabric-1.20.1-1.5.0(MOBS).jar",
@@ -915,12 +370,6 @@
       "modId": "axiom"
     },
     {
-      "path": "mods/azurelib-fabric-1.20.1-3.1.24.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/a60e1e028f88-azurelib-fabric-1.20.1-3.1.24.jar",
-      "size": 1167471,
-      "sha256": "390b40d9460ac59355b8f5751deb73756e74819f3212f2c21c180a960a1130de"
-    },
-    {
       "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/a1f7e586fbb1-BadOptimizations-2.4.1-1.20.1.jar",
       "size": 460234,
@@ -947,9 +396,9 @@
         "channel": "blockui",
         "asset": "blockui-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-blockui-0.0.1-port/blockui-0.0.1-port.jar",
-      "size": 405530,
-      "sha256": "57f8046886c45b2a47ec0ffe2f131f6bc4ac04fc3b4ad050cb66c34d4cd9e41a"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-blockui-0.0.3-port/blockui-0.0.3-port.jar",
+      "size": 408623,
+      "sha256": "eb0dd57f56b5f638433a8c2613aec36905b25d03ccac265f2867585f2303f54a"
     },
     {
       "path": "mods/cardinal-components-api-5.2.3 (LIBRERÍA).jar",
@@ -976,10 +425,17 @@
       "sha256": "b1af1f1a653a65b200c5fd547c59a97e176f6d5b2e41519596f7a30394d4f330"
     },
     {
-      "path": "mods/chisels-and-bits-fabric-20.1.20 (DECORACIÓN).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/8ef95469cf85-chisels-and-bits-fabric-20.1.20.DECORACION.jar",
-      "size": 2029613,
-      "sha256": "177a040062eaf68ecf894916144aebc017b70f39395842fbe2278356f8194702"
+      "path": "mods/chisels-and-bits.jar",
+      "modId": "chiselsandbits",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "chisels-and-bits",
+        "asset": "chisels-and-bits-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-chisels-and-bits-20.1.20-destiny.4/chisels-and-bits-20.1.20-destiny.4.jar",
+      "size": 2097117,
+      "sha256": "7dae14bbad832c3cccbaf720cbafb0116dc50fd6ca4b56096167bfb3ac74c535"
     },
     {
       "path": "mods/cicada-lib-0.14.3+1.20.1.jar",
@@ -1068,12 +524,6 @@
       "sha256": "8f680a5f9a8f725c5ececd26a28aad308b0e0daa35ef1538586974e80be6f791"
     },
     {
-      "path": "mods/craftedcore-5.8.2 (LIBRERÍA).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/97c0e9ce6726-craftedcore-5.8.2.LIBRERIA.jar",
-      "size": 782910,
-      "sha256": "626ccadc841289ecdddb6faf67979d64250d05364e6bb33318fe0cad3ada407c"
-    },
-    {
       "path": "mods/create-bits-n-bobs.jar",
       "modId": "bits_n_bobs",
       "github": {
@@ -1087,10 +537,10 @@
       "sha256": "db14633b3ce73c069cb89720b0dcf4346c88c9dd56756fbe456ac374b059066e"
     },
     {
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha.11/6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03.txt",
+      "sha256": "a19d58aaab15c4d0019e569d1c073d1b5286fdd37dbeee7a58a7d1ae76045ae1",
       "path": "mods/create-cobblestone-LICENSE.txt",
-      "sha256": "6d489af6292662d9e36d34ce49423784984a5f6e41d7b58f49b01264df59fa03",
-      "size": 7047
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-beta.22/a19d58aaab15c4d0019e569d1c073d1b5286fdd37dbeee7a58a7d1ae76045ae1.txt",
+      "size": 7167
     },
     {
       "path": "mods/create-connected.jar",
@@ -1131,10 +581,10 @@
       "sha256": "99e544c07ccca03bb20998b23dcaf99af91cb806b9fefb3df965f8d8cdeda3ec"
     },
     {
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha.11/5b15816acf54d843459404ac72a3a1fe7dd8b6d15d790b5e88c34fab9e606b7a.jar",
-      "path": "mods/createcobblestone-1.5.1+fabric-1.20.1-163.jar",
       "sha256": "5b15816acf54d843459404ac72a3a1fe7dd8b6d15d790b5e88c34fab9e606b7a",
+      "path": "mods/createcobblestone-1.5.1+fabric-1.20.1-163.jar",
       "modId": "createcobblestone",
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-beta.22/5b15816acf54d843459404ac72a3a1fe7dd8b6d15d790b5e88c34fab9e606b7a.jar",
       "size": 235879
     },
     {
@@ -1161,12 +611,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/19b93bce49fc-CreativeCore_FABRIC_v2.12.41_mc1.20.1.jar",
       "size": 1207852,
       "sha256": "b33f58a8f3176eb55150b7957ccb624fa7e56eee618ed2dd88e34d26fa1a2104"
-    },
-    {
-      "path": "mods/cristellib-1.1.5-fabric (LIBRERÍA TOWNS AND TOWER).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5c342cf0defd-cristellib-1.1.5-fabric.LIBRERIA.TOWNS.AND.TOWER.jar",
-      "size": 431581,
-      "sha256": "6d4e73a95e7bee1e0f9b2a531d40fcc255490c064f4607f58d11f48c4c61101b"
     },
     {
       "path": "mods/cupboard-fabric-1.20.1-4.2.jar",
@@ -1211,32 +655,6 @@
       "modId": "destiny_axiom_tools"
     },
     {
-      "path": "mods/destiny-combat.jar",
-      "modId": "destinycombat",
-      "github": {
-        "repository": "Destiny-Dynasty/Mod-Releases",
-        "release": "latest",
-        "channel": "destiny-combat",
-        "asset": "destiny-combat-*.jar"
-      },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-combat-0.2.11-ef20.14.17/destiny-combat-0.2.11-ef20.14.17.jar",
-      "size": 3645120,
-      "sha256": "852ed8285baf3710314bd2d2f02aac619736f4201c0b14811b53af9f38cadbd1"
-    },
-    {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.2.jar",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.38-bridge.p0.2/destinykingdoms-0.3.0-studio.38-bridge.p0.2.jar",
-      "size": 75447384,
-      "sha256": "599128b2a688d727dfe35c4c0e4cf78abcc4e36eca94083dfa99ea14583675f5",
-      "modId": "destinykingdoms",
-      "github": {
-        "repository": "Destiny-Dynasty/Mod-Releases",
-        "release": "latest",
-        "channel": "destinykingdoms",
-        "asset": "destinykingdoms-*.jar"
-      }
-    },
-    {
       "path": "mods/destiny-banking.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -1250,6 +668,32 @@
       "sha256": "9a332df8d054c734db020957f7e75ae91ed26887beb9e44b9bb08b210642cd16"
     },
     {
+      "path": "mods/destiny-combat.jar",
+      "modId": "destinycombat",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-combat",
+        "asset": "destiny-combat-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-combat-0.2.12-ef20.14.17/destiny-combat-0.2.12-ef20.14.17.jar",
+      "size": 3652294,
+      "sha256": "4eeb34cf65b813fdd6d134123de2b285d1244d53d22497ee1677925494d0ab2d"
+    },
+    {
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.2.jar",
+      "modId": "destinykingdoms",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destinykingdoms",
+        "asset": "destinykingdoms-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.38-bridge.p0.2/destinykingdoms-0.3.0-studio.38-bridge.p0.2.jar",
+      "size": 75447384,
+      "sha256": "599128b2a688d727dfe35c4c0e4cf78abcc4e36eca94083dfa99ea14583675f5"
+    },
+    {
       "path": "mods/destiny-dynasty.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -1258,9 +702,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.4/destiny-dynasty-0.24.4.jar",
-      "size": 38978685,
-      "sha256": "9dad9ea69c426cfd0fe1637db793aeb6f69220f2a749db78e0f546366d57d756"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.6/destiny-dynasty-0.24.6.jar",
+      "size": 41948742,
+      "sha256": "7ad75229012b5500e504a21e6f68fd649155a0ab114cc3542317fd883c1cfd98"
     },
     {
       "path": "mods/destiny-engine.jar",
@@ -1297,9 +741,9 @@
         "channel": "destiny-ui"
       },
       "modId": "destinyui",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-ui-0.1.17/destiny-ui-0.1.17.jar",
-      "size": 6676321,
-      "sha256": "8a9280d17b6b759da85ff54e9cd2dd0c5f9d41df644a1549809610df67eb4440"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-ui-0.1.20/destiny-ui-0.1.20.jar",
+      "size": 8765552,
+      "sha256": "c69a85f6ead74e6b16c94028064d8d4be3530358c9cb8f9e08ef6871f57e5f01"
     },
     {
       "path": "mods/destinycraft.jar",
@@ -1310,9 +754,9 @@
         "channel": "destinycraft",
         "asset": "destinycraft-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinycraft-1.0.1/destinycraft-1.0.1.jar",
-      "size": 215239,
-      "sha256": "692dac0089b7dd8ff2e483b285b56998e54d29260e24551173f6ab7082626977"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinycraft-1.0.2/destinycraft-1.0.2.jar",
+      "size": 214954,
+      "sha256": "8428d566cf923fdb57922d1a74e4b8fa0cc665e88fd8e8b2a4df3fa6e914a1ca"
     },
     {
       "path": "mods/do_a_barrel_roll-fabric-3.6.1+1.20.1 (VISUAL - ELYTRAS).jar",
@@ -1329,9 +773,9 @@
         "channel": "domum-ornamentum",
         "asset": "domum-ornamentum-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-domum-ornamentum-1.0.0-port/domum-ornamentum-1.0.0-port.jar",
-      "size": 924121,
-      "sha256": "2c6afd526089cc79998725af8302bd7ed54536e033c4cfc943dfc519aa4f54aa"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-domum-ornamentum-1.0.2-port/domum-ornamentum-1.0.2-port.jar",
+      "size": 926019,
+      "sha256": "a4eec2b5f9c69c9245298cefed310769b9aef78cfd73d46cf2a211a31e3275db"
     },
     {
       "path": "mods/dragonlib-3.0.29+mc1.20.1-fabric.jar",
@@ -1526,12 +970,6 @@
       "sha256": "507cbd2561b6a6f746fa326c86f22ff98da0628e01927fbe1c6d62747252dda6"
     },
     {
-      "path": "mods/konkrete_fabric_1.8.1_MC_1.20.1 (LIBRERÍA).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/fc45f42ec0b3-konkrete_fabric_1.8.1_MC_1.20.1.LIBRERIA.jar",
-      "size": 892067,
-      "sha256": "f87fc3ab29a8df63a5214fdfa58d2f9fa645255af64d38ba598a9f56fafccdb6"
-    },
-    {
       "path": "mods/krypton-0.2.3 (OPTIMIZACION RED).jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/95dab564d646-krypton-0.2.3.OPTIMIZACION.RED.jar",
       "size": 185895,
@@ -1628,12 +1066,6 @@
       "sha256": "153d74d44bc0fb13dc2fd38b011df7218f29f611c609826a1abc916e5d2d2f9d"
     },
     {
-      "path": "mods/melody_fabric_1.0.4_MC_1.20.1-1.20.4 (Música).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/0a1c1200a5cc-melody_fabric_1.0.4_MC_1.20.1-1.20.4.Musica.jar",
-      "size": 39696,
-      "sha256": "3f7f5bab77a01a26af4702a70af5a7fd0a6f04f4fde51a4180113790e0c9e1e7"
-    },
-    {
       "path": "mods/mightyarchitect-2.1.1+mc1.20.1-fabric.jar",
       "modId": "mightyarchitect",
       "url": "https://cdn.modrinth.com/data/FDYDUHRw/versions/Ea4KYZrI/mightyarchitect-2.1.1%2Bmc1.20.1-fabric.jar",
@@ -1661,9 +1093,9 @@
         "channel": "minecolonies",
         "asset": "minecolonies-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-minecolonies-1.0.1-port/minecolonies-1.0.1-port.jar",
-      "size": 72401871,
-      "sha256": "41d8e254915bb62e00d2f41fdd986cc9ef7bd3d02859a276a1a81d54a51c2ea8"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-minecolonies-1.0.23-port/minecolonies-1.0.23-port.jar",
+      "size": 72895070,
+      "sha256": "0cb2be4453070fc94855f207b8af950114595af52e277a47ed4f94fc4e39c011"
     },
     {
       "path": "mods/modernfix-fabric-5.25.2+mc1.20.1 (OPTIMIZACION).jar",
@@ -1709,9 +1141,9 @@
         "channel": "multipiston",
         "asset": "multipiston-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-multipiston-0.0.1-port/multipiston-0.0.1-port.jar",
-      "size": 51287,
-      "sha256": "3ebe5d1fe24293037bfdd74a546da90dc9fbf2011f652e2715136726e716e3c1"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-multipiston-0.0.6-port/multipiston-0.0.6-port.jar",
+      "size": 51323,
+      "sha256": "d12ba88fe265144026bcce5ea9ef30711e8b2d92fbba232cde61bc7ac09a5f9e"
     },
     {
       "path": "mods/no_villager_cure_discount-1.0 (BALANCE ALDEANOS).jar",
@@ -1816,12 +1248,6 @@
       "sha256": "70f354e5ecd8993908601fcdfcb4e98f7b81f42192287282a5b86712e9a6be95"
     },
     {
-      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/08a21ce69551-PuzzlesLib-v8.1.36-1.20.1-Fabric.jar",
-      "size": 1084883,
-      "sha256": "ed24c24a1453edd183806e074527e8c85cc8397e6ccfcbec8e227fa32b24f92c"
-    },
-    {
       "path": "mods/RegionsUnexploredFabric-0.5.6+1.20.1 (GENERACIÓN DE MUNDO).jar",
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/957f608e7f16-RegionsUnexploredFabric-0.5.6%2B1.20.1.GENERACION.DE.MUNDO.jar",
       "size": 5689530,
@@ -1854,9 +1280,9 @@
         "repository": "Destiny-Dynasty/Mod-Releases",
         "channel": "sable"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-sable-2.0.6%2Bfabric.1.20.1.2/sable-2.0.6-fabric.1.20.1.2.jar",
-      "size": 37789104,
-      "sha256": "1adcc1e13d5ebadbb0d3bc8af267f09493a15034daf6947546a13614142995c5"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-sable-2.0.6%2Bfabric.1.20.1.13/sable-2.0.6-fabric.1.20.1.13.jar",
+      "size": 37906498,
+      "sha256": "d6bd3326fe3983dbdd6707e41ac6ab396437b843fb10bd5eb83f3a3f3cc04b36"
     },
     {
       "path": "mods/saintsdragons-0.9.88+fabric-1.20.1.jar",
@@ -1943,10 +1369,10 @@
       "sha256": "1fcf3a2c856a874826996d6eab884b5fbff378ecc35ae808cbba0dbd02f92ad0"
     },
     {
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha.11/e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118.txt",
+      "sha256": "7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059",
       "path": "mods/steam-n-rails-LICENSE.txt",
-      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
-      "size": 7652
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-beta.22/7d3a95e5e06978064ed3f8e2b7c8f845e7fd8a405294727cc708f94cb83b8059.txt",
+      "size": 7817
     },
     {
       "path": "mods/Stellar.View-1.20.1-0.5.3-Fabric (VISUAL).jar",
@@ -1973,9 +1399,9 @@
         "channel": "structurize",
         "asset": "structurize-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-structurize-1.0.0-port/structurize-1.0.0-port.jar",
-      "size": 997709,
-      "sha256": "951298df8a9db6ba574690ad9ad7261b0abcb6c4d56153001a9f77facbbb4b1b"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-structurize-1.0.5-port/structurize-1.0.5-port.jar",
+      "size": 1440944,
+      "sha256": "d45dca4f24ab7d66a0c0bed68569bd49ed57a854f632323f6f0d33ffbf44f030"
     },
     {
       "path": "mods/supplementaries-1.20-3.1.44-fabric.jar",
@@ -2002,16 +1428,10 @@
       "sha256": "23f32e77d84279ce38747141b3ef67d8c5dadaf0f198c2e6f69f15eb40bdeb55"
     },
     {
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha.11/ff2887a677e5d0c9a9391e4ba6e409fa7a7d7392b7886d16770519cfe79e3aaf.txt",
+      "sha256": "59689b0b1f89a85f8dfb201b19c730c6ff495b51e8bd08e2db1aa42e28207b7e",
       "path": "mods/THIRD_PARTY_SOURCE_NOTICES.txt",
-      "sha256": "ff2887a677e5d0c9a9391e4ba6e409fa7a7d7392b7886d16770519cfe79e3aaf",
-      "size": 1934
-    },
-    {
-      "path": "mods/ToadLib-1.20-1.20.1-1.3.7.1.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f7ee50c168de-ToadLib-1.20-1.20.1-1.3.7.1.jar",
-      "size": 479398,
-      "sha256": "50a037e4bc3f6ad4096ec3adc677001f7a96a07b6b810a7bf3d45cbde9e5c136"
+      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-beta.22/59689b0b1f89a85f8dfb201b19c730c6ff495b51e8bd08e2db1aa42e28207b7e.txt",
+      "size": 1969
     },
     {
       "path": "mods/trinkets-3.7.2.jar",
@@ -2024,12 +1444,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/c5d56c65df13-txnilib-fabric-1.0.24-1.20.1.LIBRERIA.jar",
       "size": 1057614,
       "sha256": "b1d2848cc92f94bd3c0786e68ce0e7d750c53d3b0a82bc61603d0db2753ff355"
-    },
-    {
-      "path": "mods/ultralib-1.0.7+1.20.1 (LIBRERÍA).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/1d53037af120-ultralib-1.0.7%2B1.20.1.LIBRERIA.jar",
-      "size": 30063,
-      "sha256": "d107da35d09566cdb364dac142bfc459cdc14da364b647187df13efb43733d5f"
     },
     {
       "path": "mods/valcraft_portals-fabric-1.20.1-0.2.0.jar",
@@ -2052,9 +1466,9 @@
         "channel": "voxy-port",
         "asset": "voxy-port-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-voxy-port-0.2.15-port.1/voxy-port-0.2.15-port.1.jar",
-      "size": 90907376,
-      "sha256": "96d91285b1f1890152f8e507cdd813531d33c8383e9759f17a893a8fb4fbf574"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-voxy-port-0.2.15-port.2.destiny.14/voxy-port-0.2.15-port.2.destiny.14.jar",
+      "size": 91115472,
+      "sha256": "94c6b38a791b572ef2f110bd4dd9054077eecc4cab30c60920c127fe055386da"
     },
     {
       "path": "mods/waterframes-FABRIC-mc1.20.1-v2.1.22.jar",
@@ -2127,12 +1541,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/511a64fee21d-es_es.json",
       "size": 24101,
       "sha256": "9512bbb4f8366464d1c543c0022be5b40dd95c0fb7357ad24200aeba0bdb148f"
-    },
-    {
-      "path": "resourcepacks/Destiny Dynasty Espanol/assets/azurelib/lang/es_es.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/729e178ea02d-es_es.json",
-      "size": 3932,
-      "sha256": "d03d57831a94f6ad637262ebdb8a3b1ac0768df2ed25f501c61efefe5c52a971"
     },
     {
       "path": "resourcepacks/Destiny Dynasty Espanol/assets/bakery/lang/es_es.json",
@@ -2253,12 +1661,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/0ee27dbcc5ee-es_es.json",
       "size": 114,
       "sha256": "b85431f6ea3fa420463f0f47f529de30b41e4256fe5f925774340952efce9183"
-    },
-    {
-      "path": "resourcepacks/Destiny Dynasty Espanol/assets/fancymenu/lang/es_es.json",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/32086b84ea60-es_es.json",
-      "size": 443589,
-      "sha256": "32f99c236edf12f2829ad4e20298ca226d8ead750694ce93b51dda862c17940a"
     },
     {
       "path": "resourcepacks/Destiny Dynasty Espanol/assets/forcemaster_rpg/lang/es_es.json",

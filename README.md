@@ -1,19 +1,19 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.21** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-beta.22** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](https://github.com/Destiny-Dynasty/Modpack/releases/tag/modpack-2026.0.1-beta.21)
+- [Release actual](https://github.com/Destiny-Dynasty/Modpack/releases/tag/modpack-2026.0.1-beta.22)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
 
-Las tres variantes incorporan [Destiny UI 0.1.17](https://github.com/Destiny-Dynasty/Mod-Releases/releases/tag/mod-destiny-ui-0.1.17).
+Las tres variantes incorporan [Destiny UI](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-ui.json).
 El launcher mantiene actualizado `mods/destiny-ui.jar` desde el canal `destiny-ui`.
 Si instalaste una versión de prueba manualmente, mueve esa copia fuera de `mods` antes de actualizar.
 
@@ -31,16 +31,20 @@ de releases anteriores. Tamaño y SHA-256 verifican cada descarga. Las versiones
 previas al primer lanzamiento oficial se retiraron después de consolidar sus archivos.
 No se publica código privado ni se necesitan credenciales de GitHub en el launcher.
 
-Los mods propios se publican en **Mod-Releases**, cada uno con su canal. Destiny Dynasty usa
-`latest` en `channels/destiny-dynasty.json` y se comprueba al pulsar Jugar. Se comparte
-la misma build de Destiny Dynasty entre las tres variantes. Combat se comparte entre las tres variantes y sigue `latest` del canal `destiny-combat`; su snapshot actual es 0.1.1+ef20.14.17. Kingdoms conserva sus
-builds específicas por variante y están fijados a sus assets publicados.
+Las tres variantes comparten los canales `latest` de **Mod-Releases** para Destiny Dynasty
+(`destiny-dynasty`), Combat (`destiny-combat`) y Kingdoms / Factions (`destinykingdoms`).
+El launcher los comprueba al pulsar Jugar. Lite hereda los tres de Destiny.
+Los antiguos canales `destiny-combat-lite` y `dynasty-kingdoms-lite` ya no intervienen.
 
 Cinematic Interactions está incluido en Destiny y Staff mediante el canal propio
-`cinematic-interactions` con `latest`; Destiny Lite lo excluye.
+`cinematic-interactions` con `latest`. Destiny Lite lo excluye.
+Las tres ediciones incluyen Cinematic Zoom 1.3. Si instalaste Just Zoom 2.1.0
+a mano, retira su JAR de `mods` al actualizar. Requiere Konkrete, que ya no
+forma parte del pack. Consulta la [guía para perfiles existentes](docs/VARIANTS.md#limpieza-y-perfiles-existentes).
 
-Staff incluye Destiny Axiom Tools **0.4.0-alpha.2** y mantiene Axiom **6.1.5** y The Mighty Architectury **2.1.1** para Fabric 1.20.1,
-sin actualizaciones flotantes de esos dos mods.
+Las tres ediciones siguen los canales `aeroworks` y `chisels-and-bits` de Mod-Releases.
+Solo Staff incluye Axiom **6.1.5** y Destiny Axiom Tools
+**0.4.0-alpha.2**. The Mighty Architect **2.1.1** sigue en las tres ediciones.
 
 Solo Destiny Staff instala [Destiny Aeronautics Manager](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-aeronautics-manager.json).
 El launcher comprueba su canal `latest` al jugar y administra `mods/destiny-aeronautics-manager.jar`.
@@ -56,7 +60,7 @@ en `mods/` junto a los addons.
 Las preferencias, mundos, capturas y mods de terceros del jugador se conservan.
 Reparar es la acción explícita para restaurar archivos modificados o borrados.
 
-Destiny Banking **1.0.0-rc.4** está disponible en las tres ediciones con Destiny Dynasty **0.24.2**. El launcher comprueba el canal `destiny-banking` al jugar. Para abrir el banco escribí `/banco` en el servidor.
+Las tres ediciones incluyen Destiny Banking. El launcher comprueba el canal `destiny-banking` al jugar. Para abrir el banco escribe `/banco` en el servidor.
 
 Las tres ediciones incluyen [Destiny Engine 0.3.0-alpha.5](https://github.com/Destiny-Dynasty/Mod-Releases/releases/tag/mod-destiny-engine-0.3.0-alpha.5). El launcher revisa el canal `destiny-engine` al jugar y administra `mods/destiny-engine.jar`. Si instalaste Engine manualmente, guardá el JAR anterior fuera de `mods/` antes de actualizar. El staff puede abrir el panel de métricas con `/enginehud` y elegir entre Resumen, Ticks, Mundo y Cliente. Para consultar el modo y los contadores usá `/destinyclient status`. La integración con Destiny Bridge se ejecuta en el servidor. Para jugar alcanza con el modpack.
 

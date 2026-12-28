@@ -142,6 +142,26 @@
       }
     },
     {
+      "path": "mods/aeroworks.jar",
+      "modId": "aeroworks",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "aeroworks",
+        "asset": "aeroworks-*.jar"
+      }
+    },
+    {
+      "path": "mods/chisels-and-bits.jar",
+      "modId": "chiselsandbits",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "chisels-and-bits",
+        "asset": "chisels-and-bits-*.jar"
+      }
+    },
+    {
       "path": "mods/blockui.jar",
       "modId": "blockui",
       "github": {

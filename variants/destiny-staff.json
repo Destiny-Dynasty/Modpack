@@ -2,9 +2,7 @@
   "id": "destiny-staff",
   "enabled": true,
   "extends": "destiny",
-  "exclude": [
-    "mods/Axiom-6.0.5-for-MC1.20.1.jar"
-  ],
+  "exclude": [],
   "include": [
     {
       "path": "mods/destiny-aeronautics-manager.jar",

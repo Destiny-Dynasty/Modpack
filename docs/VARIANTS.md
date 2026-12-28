@@ -30,6 +30,42 @@ van en `extras/<variante>/<directorio-administrado>/...`; `overrides` admite una
 con estructura de instancia. Se rechazan ciclos, rutas inseguras y IDs declarados
 duplicados. Las pruebas no sustituyen una partida real para comprobar compatibilidad.
 
+## Aeroworks y herramientas de edición
+
+Las tres variantes instalan `mods/aeroworks.jar` y `mods/chisels-and-bits.jar` desde
+los canales `aeroworks` y `chisels-and-bits` de Mod-Releases. Si añadiste a mano
+una copia de esos mods con otro nombre, muévela fuera de la carpeta de mods antes de jugar.
+
+Axiom y Destiny Axiom Tools se añaden únicamente en `variants/destiny-staff.json`.
+No se necesita una exclusión de Axiom en Lite. The Mighty Architect es independiente.
+CustomNPCs descubre un motor Lua incluido en Axiom. Al abrir mundos locales en
+Destiny o Lite solo está disponible el motor de JavaScript de CustomNPCs.
+Comprueba las campañas que usen scripts de Lua antes de cambiar de edición.
+
+## Limpieza y perfiles existentes
+
+Las tres ediciones usan Cinematic Zoom 1.3. Antes de actualizar un perfil con
+Just Zoom 2.1.0 instalado a mano, mueve su JAR fuera de `mods` con el juego
+cerrado. Just Zoom necesita Konkrete 1.8.0 o superior y el pack deja de incluirlo.
+El launcher respeta los archivos añadidos o modificados por el jugador.
+
+La base ya no incluye los recursos de FancyMenu ni AzureLib, CraftedCore,
+Cristel Lib, Konkrete, Melody, Puzzles Lib, ToadLib o UltraLib. Lite ya excluía
+esas ocho bibliotecas. Si se incorpora un mod nuevo, revisa sus dependencias
+también en Lite antes de añadir de nuevo una biblioteca a la base.
+
+Lite hereda Trinkets 3.7.2 de Destiny. Beachparty 2.0.3 necesita la clase
+`dev.emi.trinkets.api.client.TrinketRenderer` al inicializar el cliente,
+aunque su manifiesto de Fabric no declara esa dependencia. Para validar Lite
+hay que entrar en un mundo además de comprobar la resolución de dependencias.
+
+Lite excluye la configuración de la base y añade una sola línea en
+`config/modernfix-mixins.properties`, con `mixin.perf.dynamic_resources=true`.
+Esto carga modelos bajo demanda y evita conservarlos todos desde el arranque.
+Si ModernFix ya creó el archivo en una instancia de Lite, el launcher conserva
+esa copia local. Para aplicar el ajuste ahí, cierra el juego y activa la misma
+opción en el archivo existente sin cambiar el resto de las preferencias.
+
 ## Mods latest
 
 Destiny Dynasty está configurado como override del pack normal y se hereda también en Lite y Staff:
@@ -48,8 +84,11 @@ Destiny Dynasty está configurado como override del pack normal y se hereda tamb
 ```
 
 El canal es obligatorio para distinguir cada mod en este repositorio compartido.
-No utilizar `/releases/latest` del repositorio completo. Combat usa la ruta estable `mods/destiny-combat.jar` y sigue `latest` del canal `destiny-combat`, compartido entre las tres variantes. Su snapshot es 0.1.1+ef20.14.17. Destiny Dynasty tiene como snapshot actual la release 0.1.1. La primera build de Destiny Dynasty
-es la importada del pack normal existente, sin recompilar el HEAD privado.
+No utilizar `/releases/latest` del repositorio completo. Las tres ediciones heredan
+los canales `destiny-dynasty`, `destiny-combat` y `destinykingdoms` de `variants/destiny.json`.
+Combat se instala en `mods/destiny-combat.jar`. Kingdoms conserva el nombre de archivo
+de Factions y el ID de Fabric `destinykingdoms`. Los canales históricos de Combat Lite
+y Kingdoms Lite no forman parte de la composición actual.
 
 El compositor genera schemaVersion 2 y una instantánea con URL, tamaño y SHA-256.
 Al pulsar Jugar se revisan los mods latest, se agrupan consultas y se usa ETag/304.
