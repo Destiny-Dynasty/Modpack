@@ -207,16 +207,6 @@
       }
     },
     {
-      "path": "mods/destinygremio-1.3.4-client.jar",
-      "modId": "destinygremio",
-      "github": {
-        "repository": "Destiny-Dynasty/Mod-Releases",
-        "release": "latest",
-        "channel": "destinygremio-client",
-        "asset": "destinygremio-client-*.jar"
-      }
-    },
-    {
       "path": "mods/destiny-dynasty.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
