@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-beta.22",
+  "version": "2026.0.1-beta.23",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -356,15 +356,12 @@
     {
       "path": "mods/destiny-combat.jar",
       "modId": "destinycombat",
-      "github": {
-        "repository": "Destiny-Dynasty/Mod-Releases",
-        "release": "latest",
-        "channel": "destiny-combat",
-        "asset": "destiny-combat-*.jar"
-      },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-combat-0.2.12-ef20.14.17/destiny-combat-0.2.12-ef20.14.17.jar",
-      "size": 3652294,
-      "sha256": "4eeb34cf65b813fdd6d134123de2b285d1244d53d22497ee1677925494d0ab2d"
+      "requires": [
+        "spa_packs"
+      ],
+      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/b4dff62835bec2189b45660711b762115c832ccd/artifacts/destiny-combat-0.3.0-ef20.14.17.jar",
+      "size": 4163257,
+      "sha256": "c2ef590729981e130257767e7dadef3c54900b0319dc7d182123b5026257d2a2"
     },
     {
       "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.3.jar",
@@ -388,9 +385,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.6/destiny-dynasty-0.24.6.jar",
-      "size": 41948742,
-      "sha256": "7ad75229012b5500e504a21e6f68fd649155a0ab114cc3542317fd883c1cfd98"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.7/destiny-dynasty-0.24.7.jar",
+      "size": 47916265,
+      "sha256": "b30e9973f70551b8b7f1e0892407d135bbfea4753309076346c6a7a964c65665"
     },
     {
       "path": "mods/destiny-engine.jar",
@@ -1004,6 +1001,13 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/59e832741109-smartbooks-fabric-1.20.1-1.2.jar",
       "size": 6752264,
       "sha256": "ab0c623397bf11be21109dba6f251d0ab49bc9908b47727d77afef9391c7391e"
+    },
+    {
+      "path": "mods/SmoothPlayerAnimations_Fabric_1.20.1_2.1.0.jar",
+      "modId": "spa_packs",
+      "url": "https://cdn.modrinth.com/data/ZdlGpqTS/versions/t1Evmtd6/SmoothPlayerAnimations_Fabric_1.20.1_2.1.0.jar",
+      "size": 769824,
+      "sha256": "5a8c18a96b3022cdf67f50844ea95217943f58642d7a925f175741678003e7e6"
     },
     {
       "path": "mods/sodium-extra-0.5.9+mc1.20.1 (OPTIMIZACION).jar",

@@ -11,6 +11,13 @@
   "exclude": [],
   "include": [
     {
+      "path": "mods/SmoothPlayerAnimations_Fabric_1.20.1_2.1.0.jar",
+      "modId": "spa_packs",
+      "url": "https://cdn.modrinth.com/data/ZdlGpqTS/versions/t1Evmtd6/SmoothPlayerAnimations_Fabric_1.20.1_2.1.0.jar",
+      "size": 769824,
+      "sha256": "5a8c18a96b3022cdf67f50844ea95217943f58642d7a925f175741678003e7e6"
+    },
+    {
       "path": "mods/cinematic-interactions.jar",
       "modId": "cinematic",
       "github": {
@@ -239,12 +246,12 @@
     {
       "path": "mods/destiny-combat.jar",
       "modId": "destinycombat",
-      "github": {
-        "repository": "Destiny-Dynasty/Mod-Releases",
-        "release": "latest",
-        "channel": "destiny-combat",
-        "asset": "destiny-combat-*.jar"
-      }
+      "requires": [
+        "spa_packs"
+      ],
+      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/b4dff62835bec2189b45660711b762115c832ccd/artifacts/destiny-combat-0.3.0-ef20.14.17.jar",
+      "size": 4163257,
+      "sha256": "c2ef590729981e130257767e7dadef3c54900b0319dc7d182123b5026257d2a2"
     },
     {
       "path": "mods/createbigcannons-5.11.4-mc.1.20.1-fabric.jar",

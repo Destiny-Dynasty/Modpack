@@ -85,8 +85,12 @@ Destiny Dynasty está configurado como override del pack normal y se hereda tamb
 
 El canal es obligatorio para distinguir cada mod en este repositorio compartido.
 No utilizar `/releases/latest` del repositorio completo. Las tres ediciones heredan
-los canales `destiny-dynasty`, `destiny-combat` y `destinykingdoms` de `variants/destiny.json`.
-Combat se instala en `mods/destiny-combat.jar`. Kingdoms conserva el nombre de archivo
+los canales `destiny-dynasty` y `destinykingdoms` de `variants/destiny.json`.
+Beta.23 fija Combat en `mods/destiny-combat.jar` por URL de commit y SHA-256.
+La versión de Smooth Player Animations se fija por URL oficial de Modrinth en la misma definición.
+Actualizá ambas referencias juntas y verificá las tres ediciones al cambiar sus versiones.
+El canal anterior de Combat queda para los perfiles previos a esta migración.
+Kingdoms conserva el nombre de archivo
 de Factions y el ID de Fabric `destinykingdoms`. Los canales históricos de Combat Lite
 y Kingdoms Lite no forman parte de la composición actual.
 

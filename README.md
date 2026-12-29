@@ -1,17 +1,24 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.22** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-beta.23** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](https://github.com/Destiny-Dynasty/Modpack/releases/tag/modpack-2026.0.1-beta.22)
+- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.23.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
+
+**Beta.23 incluye Destiny Combat 0.3.0** con Blade Physics y Destiny Smooth Combat integrados.
+Las tres ediciones instalan también Smooth Player Animations 2.1.0 para Fabric.
+Actualizá el pack antes de entrar. Si agregaste manualmente los JAR antiguos de Combat,
+Blade Physics o Destiny Smooth Combat, movelos fuera de `mods`. Conservá el archivo administrado
+`mods/destiny-combat.jar`. En combate, equipá una espada compatible, dejá libre la otra mano
+y pulsá la coma para probar el modo manual. Encontrarás los controles en Novedades → Destiny Combat.
 
 Las tres variantes incorporan [Destiny UI](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-ui.json).
 El launcher mantiene actualizado `mods/destiny-ui.jar` desde el canal `destiny-ui`.
@@ -32,8 +39,9 @@ previas al primer lanzamiento oficial se retiraron después de consolidar sus ar
 No se publica código privado ni se necesitan credenciales de GitHub en el launcher.
 
 Las tres variantes comparten los canales `latest` de **Mod-Releases** para Destiny Dynasty
-(`destiny-dynasty`), Combat (`destiny-combat`) y Kingdoms / Factions (`destinykingdoms`).
-El launcher los comprueba al pulsar Jugar. Lite hereda los tres de Destiny.
+(`destiny-dynasty`) y Kingdoms / Factions (`destinykingdoms`).
+El launcher los comprueba al pulsar Jugar. Lite hereda ambos de Destiny.
+Combat y Smooth Player Animations se actualizan juntos mediante la versión del pack.
 Los antiguos canales `destiny-combat-lite` y `dynasty-kingdoms-lite` ya no intervienen.
 
 Cinematic Interactions está incluido en Destiny y Staff mediante el canal propio
