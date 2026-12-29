@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-beta.23",
+  "version": "2026.0.1-beta.24",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -359,9 +359,9 @@
       "requires": [
         "spa_packs"
       ],
-      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/b4dff62835bec2189b45660711b762115c832ccd/artifacts/destiny-combat-0.3.0-ef20.14.17.jar",
-      "size": 4163257,
-      "sha256": "c2ef590729981e130257767e7dadef3c54900b0319dc7d182123b5026257d2a2"
+      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/5f96a0f98257b9aa77102daafa658af48dd09e20/artifacts/destiny-combat-0.3.1-ef20.14.17.jar",
+      "size": 4197893,
+      "sha256": "1068da2a85caebb721b06f41431a97cddafede001d5a7c30398ac78187db4f06"
     },
     {
       "path": "mods/destiny-dynasty-factions-0.3.0-studio.40.jar",

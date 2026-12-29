@@ -1,24 +1,27 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.23** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-beta.24** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.23.md)
+- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.24.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
 
-**Beta.23 incluye Destiny Combat 0.3.0** con Blade Physics y Destiny Smooth Combat integrados.
-Las tres ediciones instalan también Smooth Player Animations 2.1.0 para Fabric.
-Actualizá el pack antes de entrar. Si agregaste manualmente los JAR antiguos de Combat,
-Blade Physics o Destiny Smooth Combat, movelos fuera de `mods`. Conservá el archivo administrado
-`mods/destiny-combat.jar`. En combate, equipá una espada compatible, dejá libre la otra mano
-y pulsá la coma para probar el modo manual. Encontrarás los controles en Novedades → Destiny Combat.
+**Beta.24 incluye Destiny Combat 0.3.1** con un rival de práctica por puntos.
+En un servidor que habilite la práctica, un operador de nivel 2 o superior puede
+usar `/sparring rapido` cuando esté solo en supervivencia, con PvP y Blade activos.
+La sesión se cierra con `/sparring parar` o al entrar otro jugador.
+
+Las tres ediciones conservan Smooth Player Animations 2.1.0 para Fabric. Blade Physics
+y Destiny Smooth Combat están integrados en `mods/destiny-combat.jar`. Si instalaste
+copias por tu cuenta, movelas fuera de `mods` antes de actualizar desde el launcher.
+Encontrarás los controles en Novedades → Destiny Combat.
 
 Las tres variantes incorporan [Destiny UI](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-ui.json).
 El launcher mantiene actualizado `mods/destiny-ui.jar` desde el canal `destiny-ui`.
