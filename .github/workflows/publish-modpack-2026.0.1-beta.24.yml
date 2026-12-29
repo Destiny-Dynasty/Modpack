@@ -1,0 +1,33 @@
+name: Publish Destiny Modpacks 2026.0.1-beta.24
+on:
+  push:
+    branches: ['release/modpack-2026.0.1-beta.24']
+    paths: ['.github/workflows/publish-modpack-2026.0.1-beta.24.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency: publish-modpack-2026.0.1-beta.24
+jobs:
+  release:
+    if: github.repository == 'Destiny-Dynasty/Modpack' && github.actor == 'Eibsnaits'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Publish verified beta from the tested manifest commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: Destiny-Dynasty/Modpack
+          SHA: '820691aa4751bd577f44b745f8a38ec0efe8be85'
+          TAG: 'modpack-2026.0.1-beta.24'
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$REPO/commits/main" --jq .sha)" = "$SHA"
+          gh api "repos/$REPO/actions/runs/52435714627" |
+            jq -e --arg sha "$SHA" '.head_sha == $sha and .conclusion == "success"' >/dev/null
+          gh api "repos/$REPO/contents/docs/RELEASE_NOTES-2026.0.1-beta.24.md?ref=$SHA" --jq .content |
+            base64 -d > notes.md
+          echo "d95826b287572ec440e825dea68ffe30cf47f338cb480b4cc1f619fe48277e78  notes.md" | sha256sum -c
+          gh release create "$TAG" --repo "$REPO" --prerelease --target "$SHA" \
+            --title "Destiny Modpacks 2026.0.1-beta.24" --notes-file notes.md
+          gh release view "$TAG" --repo "$REPO" --json isPrerelease,isDraft,tagName,url
