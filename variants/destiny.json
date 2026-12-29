@@ -249,9 +249,9 @@
       "requires": [
         "spa_packs"
       ],
-      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/5f96a0f98257b9aa77102daafa658af48dd09e20/artifacts/destiny-combat-0.3.1-ef20.14.17.jar",
-      "size": 4197893,
-      "sha256": "1068da2a85caebb721b06f41431a97cddafede001d5a7c30398ac78187db4f06"
+      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/872d65e4df963a040c00e04e72a4bc41e7db1f56/artifacts/destiny-combat-0.3.2-gestos.2-ef20.14.17.jar",
+      "size": 4209226,
+      "sha256": "ac621705a20ff825b69fa2470a97056346a09a45199529e58fac0c0b851985e0"
     },
     {
       "path": "mods/createbigcannons-5.11.4-mc.1.20.1-fabric.jar",

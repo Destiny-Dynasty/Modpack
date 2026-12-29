@@ -1,19 +1,24 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.24** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-beta.25** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.24.md)
+- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.25.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
 
-**Beta.24 incluye Destiny Combat 0.3.1** con un rival de práctica por puntos.
+**Beta.25 incluye Destiny Combat 0.3.2-gestos.2** con cortes manuales más amplios.
+Mantené el botón izquierdo y mové el mouse rápido desde la postura vertical.
+Hacia adelante hacés una estocada y hacia vos, un corte descendente. Para encadenar
+cortes laterales, invertí el movimiento al terminar de cruzar el filo. Con **O**
+podés graduar o desactivar la cámara de corte.
+
 En un servidor que habilite la práctica, un operador de nivel 2 o superior puede
 usar `/sparring rapido` cuando esté solo en supervivencia, con PvP y Blade activos.
 La sesión se cierra con `/sparring parar` o al entrar otro jugador.
