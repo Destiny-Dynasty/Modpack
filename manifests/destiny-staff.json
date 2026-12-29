@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-staff",
-  "version": "2026.0.1-beta.25",
+  "version": "2026.0.1-beta.26",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -673,9 +673,9 @@
       "requires": [
         "spa_packs"
       ],
-      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/872d65e4df963a040c00e04e72a4bc41e7db1f56/artifacts/destiny-combat-0.3.2-gestos.2-ef20.14.17.jar",
-      "size": 4209226,
-      "sha256": "ac621705a20ff825b69fa2470a97056346a09a45199529e58fac0c0b851985e0"
+      "url": "https://raw.githubusercontent.com/Destiny-Dynasty/Mod-Releases/78ee29cae382f560ffb119c9b642dd97e9832a5a/artifacts/destiny-combat-0.3.2-gestos.4-ef20.14.17.jar",
+      "size": 4223297,
+      "sha256": "0ae570617a9f3a426df3da2a9c916b122cf75fa2953474490ece67f40d6d8c11"
     },
     {
       "path": "mods/destiny-dynasty-factions-0.3.0-studio.40.jar",

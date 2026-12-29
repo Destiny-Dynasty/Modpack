@@ -1,19 +1,25 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.25** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+Release de assets y manifiestos del launcher: **2026.0.1-beta.26** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.25.md)
+- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.26.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
 
-**Beta.25 incluye Destiny Combat 0.3.2-gestos.2** con cortes manuales más amplios.
+**Beta.26 incluye Destiny Combat 0.3.2-gestos.4**. Equipá una espada de hierro,
+una de diamante o una larga de hierro. Con la otra mano libre y el combate clásico
+activo (**V**), usá `/dmc on` para entrar al modo manual y `/dmc off` para salir.
+La coma o `/dmc` alternan el modo. Consultá `/dmc status` si el cambio no se confirma.
+Estos comandos son privados y se pueden usar sin permisos de operador. En creativo
+con Axiom, cerrá el editor y desactivá las herramientas de construcción antes de jugar.
+
 Mantené el botón izquierdo y mové el mouse rápido desde la postura vertical.
 Hacia adelante hacés una estocada y hacia vos, un corte descendente. Para encadenar
 cortes laterales, invertí el movimiento al terminar de cruzar el filo. Con **O**
