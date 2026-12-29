@@ -678,7 +678,7 @@
       "sha256": "c2ef590729981e130257767e7dadef3c54900b0319dc7d182123b5026257d2a2"
     },
     {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.38-bridge.p0.3.jar",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.40.jar",
       "modId": "destinykingdoms",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -686,9 +686,9 @@
         "channel": "destinykingdoms",
         "asset": "destinykingdoms-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.38-bridge.p0.3/destinykingdoms-0.3.0-studio.38-bridge.p0.3.jar",
-      "size": 75461294,
-      "sha256": "39858bc37268093178cf662557189460ad987fcbd0e2a05f89a0019e60d9a5e6"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.40/destinykingdoms-0.3.0-studio.40.jar",
+      "size": 75967816,
+      "sha256": "e989bafcb75d7ba01596583936ff855ccacb0588f018f0e62dcd96735fea90e5"
     },
     {
       "path": "mods/destiny-dynasty.jar",
@@ -699,9 +699,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.7/destiny-dynasty-0.24.7.jar",
-      "size": 47916265,
-      "sha256": "b30e9973f70551b8b7f1e0892407d135bbfea4753309076346c6a7a964c65665"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.8/destiny-dynasty-0.24.8.jar",
+      "size": 47912854,
+      "sha256": "d4c3493035103abd7ec5a4845ffccf76c7a513c5665a555690b00517e7f95c60"
     },
     {
       "path": "mods/destiny-engine.jar",
