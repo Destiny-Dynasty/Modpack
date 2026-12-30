@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny",
-  "version": "2026.0.1-beta.26",
+  "version": "2026.0.2-alpha.1",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -684,6 +684,19 @@
       "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-engine-0.3.0-alpha.5/destiny-engine-0.3.0-alpha.5.jar",
       "size": 123821,
       "sha256": "fb317cadb4fc27a815d1e301b40c7fdc541396308c0f28cf726ac892a89681f1"
+    },
+    {
+      "path": "mods/destiny-media.jar",
+      "modId": "destinymedia",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-media",
+        "asset": "destiny-media-*.jar"
+      },
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-media-0.1.0/destiny-media-0.1.0.jar",
+      "size": 218620592,
+      "sha256": "fe88026148eaa7e0874e8b7b90a5b37789c259a262f3336a165b0c38f6cd129b"
     },
     {
       "path": "mods/destiny-stellarity-create.jar",

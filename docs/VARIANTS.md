@@ -68,6 +68,13 @@ opción en el archivo existente sin cambiar el resto de las preferencias.
 
 ## Mods latest
 
+Las tres ediciones heredan `mods/destiny-media.jar` de Destiny. El canal
+[`destiny-media`](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-media.json)
+distribuye el mod con el identificador Fabric `destinymedia`. En multijugador
+instalá la misma compilación en el servidor para utilizar los bloques y las
+cinemáticas. Si instalaste una versión de prueba manual, mové esa copia fuera
+de `mods` con Minecraft cerrado antes de actualizar el perfil.
+
 Destiny Dynasty está configurado como override del pack normal y se hereda también en Lite y Staff:
 
 ```json

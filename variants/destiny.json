@@ -58,6 +58,16 @@
       "modId": "destiny_engine"
     },
     {
+      "path": "mods/destiny-media.jar",
+      "modId": "destinymedia",
+      "github": {
+        "repository": "Destiny-Dynasty/Mod-Releases",
+        "release": "latest",
+        "channel": "destiny-media",
+        "asset": "destiny-media-*.jar"
+      }
+    },
+    {
       "path": "mods/destiny-ui.jar",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",

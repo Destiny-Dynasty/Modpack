@@ -1,19 +1,25 @@
 # Destiny Dynasty — Modpacks
 
-Release de assets y manifiestos del launcher: **2026.0.1-beta.26** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+**Destiny Modpacks 2026.0.2-alpha.1** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](docs/RELEASE_NOTES-2026.0.1-beta.26.md)
+- [Release actual](docs/RELEASE_NOTES-2026.0.2-alpha.1.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
 - [Destiny Staff](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-staff.json)
 - [Mods propios y builds parcheadas](https://github.com/Destiny-Dynasty/Mod-Releases)
 
-**Beta.26 incluye Destiny Combat 0.3.2-gestos.4**. Equipá una espada de hierro,
+**Destiny Media 0.1.0** llega a Destiny, Lite y Staff. El launcher instala
+`mods/destiny-media.jar` desde el [canal de Destiny Media](https://github.com/Destiny-Dynasty/Mod-Releases/blob/main/channels/destiny-media.json).
+Si instalaste una copia de prueba manualmente, movela fuera de `mods` con el juego cerrado.
+Para probar el proyector, reproducí la demo en **Lista**. En **Imagen** podés activar
+**Sombras de jugadores** con el haz encendido. Vienen desactivadas por defecto.
+
+**Destiny Combat 0.3.2-gestos.4**. Equipá una espada de hierro,
 una de diamante o una larga de hierro. Con la otra mano libre y el combate clásico
 activo (**V**), usá `/dmc on` para entrar al modo manual y `/dmc off` para salir.
 La coma o `/dmc` alternan el modo. Consultá `/dmc status` si el cambio no se confirma.
