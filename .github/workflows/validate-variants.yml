@@ -10,6 +10,9 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Check Core fallback in all variants
+        shell: pwsh
+        run: ./tools/Sync-CoreFallback.ps1 -Check
       - name: Test composition and release policies
         shell: pwsh
         run: ./tools/Test-PackVariants.ps1 -OutputDirectory "$env:RUNNER_TEMP/variant-tests"
