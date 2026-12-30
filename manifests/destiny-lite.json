@@ -358,7 +358,7 @@
       "sha256": "0ae570617a9f3a426df3da2a9c916b122cf75fa2953474490ece67f40d6d8c11"
     },
     {
-      "path": "mods/destiny-dynasty-factions-0.3.0-studio.40.jar",
+      "path": "mods/destiny-dynasty-factions-0.3.0-studio.47.jar",
       "modId": "destinykingdoms",
       "github": {
         "repository": "Destiny-Dynasty/Mod-Releases",
@@ -366,9 +366,9 @@
         "channel": "destinykingdoms",
         "asset": "destinykingdoms-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.40/destinykingdoms-0.3.0-studio.40.jar",
-      "size": 75967816,
-      "sha256": "e989bafcb75d7ba01596583936ff855ccacb0588f018f0e62dcd96735fea90e5"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destinykingdoms-0.3.0-studio.47/destinykingdoms-0.3.0-studio.47.jar",
+      "size": 76057641,
+      "sha256": "348cfddc43737ccd329724ec320eeff3572af66a55b9a26a730d91c2672616a7"
     },
     {
       "path": "mods/destiny-dynasty.jar",
