@@ -1,4 +1,4 @@
-# Destiny, Lite y Staff · 2026.0.2-alpha.1
+# Destiny, Lite y Staff · 2026.0.1-alpha.27
 
 ### Cambios principales
 
