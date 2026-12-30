@@ -693,9 +693,9 @@
         "channel": "destiny-dynasty"
       },
       "modId": "destinydynasty",
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.9/destiny-dynasty-0.24.9.jar",
-      "size": 47912931,
-      "sha256": "40ccac44038681cdc4596e08013c1da84820ee01451d1347ce194e2d5a867efb"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-dynasty-0.24.10/destiny-dynasty-0.24.10.jar",
+      "size": 43960904,
+      "sha256": "6e31afc1936d937d36ff3a1fac9d2003c2331bcb0774fbb1b85b494f47d5cdd6"
     },
     {
       "path": "mods/destiny-engine.jar",
