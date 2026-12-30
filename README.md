@@ -1,12 +1,12 @@
 # Destiny Dynasty — Modpacks
 
-**Destiny Modpacks 2026.0.2-alpha.1** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
+**Destiny Modpacks 2026.0.1-alpha.27** · Minecraft **1.20.1** · Fabric Loader **0.19.5** · Java **21**.
 
 
 Destiny, Destiny Lite y Destiny Staff se generan desde una base común. Lite aplica
 exclusiones y archivos específicos; Staff requiere autorización de Discord en el launcher.
 
-- [Release actual](docs/RELEASE_NOTES-2026.0.2-alpha.1.md)
+- [Release actual](docs/RELEASE_NOTES-2026.0.1-alpha.27.md)
 
 - [Destiny](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny.json)
 - [Destiny Lite](https://raw.githubusercontent.com/Destiny-Dynasty/Modpack/main/manifests/destiny-lite.json)
