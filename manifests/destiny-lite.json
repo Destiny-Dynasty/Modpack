@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "packId": "destiny-lite",
-  "version": "2026.0.1-alpha.27",
+  "version": "2026.0.1-alpha.28",
   "minecraftVersion": "1.20.1",
   "fabricLoaderVersion": "0.19.5",
   "javaVersion": 21,
@@ -85,12 +85,6 @@
       "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/161b1b802017-athena-fabric-1.20.1-3.1.2.jar",
       "size": 74370,
       "sha256": "da18e81a3b72263a67c40e325537c587b48fff2fabb625c612ca4d7c2f386ecd"
-    },
-    {
-      "path": "mods/auroramedia-1.0.0.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/0c7c5c8a0b71-auroramedia-1.0.0.jar",
-      "size": 124432,
-      "sha256": "3a0d7534fa4ebb3b408d8c38ef3ca21e658a2b1801537e451c9a8bec63dcfc15"
     },
     {
       "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
@@ -411,9 +405,9 @@
         "channel": "destiny-media",
         "asset": "destiny-media-*.jar"
       },
-      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-media-0.1.0/destiny-media-0.1.0.jar",
-      "size": 218620592,
-      "sha256": "fe88026148eaa7e0874e8b7b90a5b37789c259a262f3336a165b0c38f6cd129b"
+      "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-destiny-media-0.1.1/destiny-media-0.1.1.jar",
+      "size": 218623337,
+      "sha256": "b86dc570b3ae4381e2f7563f63cc19c2a853e9121b61e65babb1d397eb2e7866"
     },
     {
       "path": "mods/destiny-stellarity-create.jar",
@@ -1159,30 +1153,6 @@
       "url": "https://github.com/Destiny-Dynasty/Mod-Releases/releases/download/mod-voxy-port-0.2.15-port.2.destiny.14/voxy-port-0.2.15-port.2.destiny.14.jar",
       "size": 91115472,
       "sha256": "94c6b38a791b572ef2f110bd4dd9054077eecc4cab30c60920c127fe055386da"
-    },
-    {
-      "path": "mods/waterframes-FABRIC-mc1.20.1-v2.1.22.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/80d026e5b976-waterframes-FABRIC-mc1.20.1-v2.1.22.jar",
-      "size": 261974,
-      "sha256": "7d8cff807bc53eaa6f4af2dc6c565d28a81663818c3dc566fd7c3a445b7b0962"
-    },
-    {
-      "path": "mods/watermedia_youtube_plugin-2.1.2.jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/f3e35e752f73-watermedia_youtube_plugin-2.1.2.jar",
-      "size": 3830072,
-      "sha256": "95c2841103b4d1e0c222f29b49d9500c0d5306772aa18c6eb11925be6ff7507e"
-    },
-    {
-      "path": "mods/watermedia-2.1.37 (LIBRERIA WATERFRAMES).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/5e595d4da906-watermedia-2.1.37.LIBRERIA.WATERFRAMES.jar",
-      "size": 37046674,
-      "sha256": "cdd8e1b50e4dee0892c5ed02724cea6b1a74d2b718c7e974c9cfc0efa8c10389"
-    },
-    {
-      "path": "mods/watervision-FB-mc1.20.1-v0.1.0-alpha (CINEMATICAS).jar",
-      "url": "https://github.com/Destiny-Dynasty/Modpack/releases/download/modpack-2026.0.1-alpha/3aff8acec82b-watervision-FB-mc1.20.1-v0.1.0-alpha.CINEMATICAS.jar",
-      "size": 81782,
-      "sha256": "abab97a9d61f4471ff6e4011ae077baf4cd4ff292781c317ea5b45b005030a9c"
     },
     {
       "path": "mods/waystones-fabric-1.20.1-14.1.17 (WAYSTONES).jar",
